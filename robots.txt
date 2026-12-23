@@ -1,0 +1,7 @@
+User-Agent: *
+Allow: /
+Allow: /llms.txt
+Disallow: /*?_rsc=
+Disallow: /*.txt$
+
+Sitemap: https://coolhouse.co.kr/sitemap.xml
