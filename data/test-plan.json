@@ -1,0 +1,2522 @@
+{
+ "bundles": {
+  "1": {
+   "name": "집 전체·이사 원상복구",
+   "groups": [
+    "집수리"
+   ],
+   "volume": 1855,
+   "words": [
+    "집수리",
+    "집수리업체",
+    "원상복구",
+    "부분수리",
+    "이사원상복구",
+    "전세원상복구",
+    "월세원상복구",
+    "집보수"
+   ]
+  },
+  "2": {
+   "name": "주방·현관·바닥",
+   "groups": [
+    "싱크대",
+    "현관문·방화문",
+    "몰딩·바닥"
+   ],
+   "volume": 950,
+   "words": [
+    "싱크대수리",
+    "현관문수리",
+    "싱크대문짝교체",
+    "싱크대리폼",
+    "방화문수리",
+    "싱크대상판수리",
+    "싱크대상판교체",
+    "싱크대상판복원",
+    "인조대리석수리",
+    "인조대리석복원",
+    "인조대리석상판수리",
+    "싱크대문짝수리",
+    "싱크대경첩수리",
+    "싱크대경첩교체",
+    "싱크대상판깨짐",
+    "현관문도색",
+    "방화문도색",
+    "현관문필름",
+    "몰딩수리",
+    "걸레받이수리",
+    "걸레받이교체"
+   ]
+  },
+  "3": {
+   "name": "방 안·벽·욕실",
+   "groups": [
+    "욕실·타일",
+    "벽·천장",
+    "방문·문틀",
+    "설치·기타"
+   ],
+   "volume": 975,
+   "words": [
+    "타일보수",
+    "부분도배",
+    "환풍기교체",
+    "방문교체",
+    "문고리교체",
+    "욕실환풍기교체",
+    "벽지보수",
+    "문틀보수",
+    "방문수리",
+    "방문손잡이교체",
+    "문짝수리",
+    "방문짝수리",
+    "방문구멍",
+    "방문구멍수리",
+    "방문파손",
+    "방문짝교체",
+    "문틀수리",
+    "문지방수리",
+    "문지방철거",
+    "방문필름시공",
+    "문짝필름보수",
+    "벽구멍수리",
+    "벽구멍메우기",
+    "석고보드수리",
+    "석고보드보수",
+    "벽파손수리",
+    "아트월수리",
+    "아트월타일보수",
+    "천장수리",
+    "천장석고보드보수",
+    "욕실타일보수",
+    "타일깨짐보수",
+    "백시멘트보수",
+    "점검구설치",
+    "천장점검구",
+    "빨래건조대설치"
+   ]
+  }
+ },
+ "dongs": [
+  {
+   "n": 1,
+   "sido": "경기",
+   "sgg": "시흥시",
+   "dong": "장현동",
+   "wave": 1,
+   "fact": {
+    "apts": 12,
+    "units": 7645,
+    "old20": 3,
+    "big": [
+     {
+      "name": "시흥장현LH23단지아파트",
+      "units": 1058,
+      "year": 2022
+     },
+     {
+      "name": "시흥능곡역 모아미래도에듀포레",
+      "units": 928,
+      "year": 2020
+     },
+     {
+      "name": "시흥 능곡 장현 리슈빌퍼스트클래스아파트",
+      "units": 891,
+      "year": 2020
+     }
+    ]
+   },
+   "posts": {
+    "map": {
+     "bundle": 1,
+     "word": "집수리",
+     "path": "/map/시흥시/장현동",
+     "case": false
+    },
+    "area": {
+     "bundle": 2,
+     "word": "싱크대수리",
+     "path": "/area/시흥시/장현동",
+     "case": false
+    },
+    "grid": {
+     "bundle": 3,
+     "word": "벽구멍메우기",
+     "path": "/grid/시흥시/장현동",
+     "case": true
+    }
+   }
+  },
+  {
+   "n": 2,
+   "sido": "서울",
+   "sgg": "송파구",
+   "dong": "송파동",
+   "wave": 1,
+   "fact": {
+    "apts": 11,
+    "units": 5278,
+    "old20": 8,
+    "big": [
+     {
+      "name": "가락삼익맨숀",
+      "units": 936,
+      "year": 1984
+     },
+     {
+      "name": "송파삼성래미안",
+      "units": 845,
+      "year": 2001
+     },
+     {
+      "name": "래미안송파파인탑",
+      "units": 794,
+      "year": 2012
+     }
+    ]
+   },
+   "posts": {
+    "map": {
+     "bundle": 2,
+     "word": "현관문수리",
+     "path": "/map/송파구/송파동",
+     "case": false
+    },
+    "area": {
+     "bundle": 3,
+     "word": "벽구멍수리",
+     "path": "/area/송파구/송파동",
+     "case": true
+    },
+    "grid": {
+     "bundle": 1,
+     "word": "집수리업체",
+     "path": "/grid/송파구/송파동",
+     "case": false
+    }
+   }
+  },
+  {
+   "n": 3,
+   "sido": "서울",
+   "sgg": "노원구",
+   "dong": "중계동",
+   "wave": 1,
+   "fact": {
+    "apts": 48,
+    "units": 35586,
+    "old20": 45,
+    "big": [
+     {
+      "name": "중계그린",
+      "units": 3481,
+      "year": 1990
+     },
+     {
+      "name": "중계시영3단지목련",
+      "units": 2619,
+      "year": 1991
+     },
+     {
+      "name": "중계무지개아파트",
+      "units": 2433,
+      "year": 1991
+     }
+    ]
+   },
+   "posts": {
+    "map": {
+     "bundle": 3,
+     "word": "빨래건조대설치",
+     "path": "/map/노원구/중계동",
+     "case": true
+    },
+    "area": {
+     "bundle": 1,
+     "word": "원상복구",
+     "path": "/area/노원구/중계동",
+     "case": false
+    },
+    "grid": {
+     "bundle": 2,
+     "word": "싱크대문짝교체",
+     "path": "/grid/노원구/중계동",
+     "case": false
+    }
+   }
+  },
+  {
+   "n": 4,
+   "sido": "경기",
+   "sgg": "광주시",
+   "dong": "탄벌동",
+   "wave": 1,
+   "fact": {
+    "apts": 11,
+    "units": 5132,
+    "old20": 5,
+    "big": [
+     {
+      "name": "광주동보허브빌",
+      "units": 815,
+      "year": 1996
+     },
+     {
+      "name": "벽산블루밍1, 2단지",
+      "units": 716,
+      "year": 2011
+     },
+     {
+      "name": "두산위브광주센트럴파크",
+      "units": 693,
+      "year": 2024
+     }
+    ]
+   },
+   "posts": {
+    "map": {
+     "bundle": 1,
+     "word": "부분수리",
+     "path": "/map/광주시/탄벌동",
+     "case": false
+    },
+    "area": {
+     "bundle": 2,
+     "word": "싱크대리폼",
+     "path": "/area/광주시/탄벌동",
+     "case": false
+    },
+    "grid": {
+     "bundle": 3,
+     "word": "욕실환풍기교체",
+     "path": "/grid/광주시/탄벌동",
+     "case": true
+    }
+   }
+  },
+  {
+   "n": 5,
+   "sido": "서울",
+   "sgg": "강동구",
+   "dong": "암사동",
+   "wave": 1,
+   "fact": {
+    "apts": 12,
+    "units": 10418,
+    "old20": 8,
+    "big": [
+     {
+      "name": "강동롯데캐슬퍼스트아파트",
+      "units": 3226,
+      "year": 2008
+     },
+     {
+      "name": "암사선사현대",
+      "units": 2938,
+      "year": 2000
+     },
+     {
+      "name": "프라이어팰리스",
+      "units": 1622,
+      "year": 2007
+     }
+    ]
+   },
+   "posts": {
+    "map": {
+     "bundle": 2,
+     "word": "방화문수리",
+     "path": "/map/강동구/암사동",
+     "case": false
+    },
+    "area": {
+     "bundle": 3,
+     "word": "방문짝수리",
+     "path": "/area/강동구/암사동",
+     "case": true
+    },
+    "grid": {
+     "bundle": 1,
+     "word": "이사원상복구",
+     "path": "/grid/강동구/암사동",
+     "case": false
+    }
+   }
+  },
+  {
+   "n": 6,
+   "sido": "경기",
+   "sgg": "남양주시",
+   "dong": "별내동",
+   "wave": 1,
+   "fact": {
+    "apts": 39,
+    "units": 26341,
+    "old20": 0,
+    "big": [
+     {
+      "name": "미리내마을LH4-4",
+      "units": 1331,
+      "year": 2014
+     },
+     {
+      "name": "별가람마을 1-2단지 아파트",
+      "units": 1220,
+      "year": 2019
+     },
+     {
+      "name": "별내별빛마을LH3단지",
+      "units": 1144,
+      "year": 2013
+     }
+    ]
+   },
+   "posts": {
+    "map": {
+     "bundle": 3,
+     "word": "욕실환풍기교체",
+     "path": "/map/남양주시/별내동",
+     "case": false
+    },
+    "area": {
+     "bundle": 1,
+     "word": "전세원상복구",
+     "path": "/area/남양주시/별내동",
+     "case": false
+    },
+    "grid": {
+     "bundle": 2,
+     "word": "인조대리석상판수리",
+     "path": "/grid/남양주시/별내동",
+     "case": true
+    }
+   }
+  },
+  {
+   "n": 7,
+   "sido": "서울",
+   "sgg": "은평구",
+   "dong": "대조동",
+   "wave": 1,
+   "fact": {
+    "apts": 2,
+    "units": 1334,
+    "old20": 1,
+    "big": [
+     {
+      "name": "호반베르디움 스테이원",
+      "units": 977,
+      "year": 2022
+     },
+     {
+      "name": "삼성타운아파트",
+      "units": 357,
+      "year": 1997
+     }
+    ]
+   },
+   "posts": {
+    "map": {
+     "bundle": 1,
+     "word": "월세원상복구",
+     "path": "/map/은평구/대조동",
+     "case": false
+    },
+    "area": {
+     "bundle": 2,
+     "word": "싱크대상판교체",
+     "path": "/area/은평구/대조동",
+     "case": false
+    },
+    "grid": {
+     "bundle": 3,
+     "word": "문지방철거",
+     "path": "/grid/은평구/대조동",
+     "case": true
+    }
+   }
+  },
+  {
+   "n": 8,
+   "sido": "경기",
+   "sgg": "안성시",
+   "dong": "당왕동",
+   "wave": 1,
+   "fact": {
+    "apts": 8,
+    "units": 6975,
+    "old20": 4,
+    "big": [
+     {
+      "name": "안성 삼정그린코아더베스트 아파트",
+      "units": 1657,
+      "year": 2019
+     },
+     {
+      "name": "e편한세상안성그랑루체",
+      "units": 1370,
+      "year": 2024
+     },
+     {
+      "name": "금호어울림 더프라임아파트",
+      "units": 1240,
+      "year": 2024
+     }
+    ]
+   },
+   "posts": {
+    "map": {
+     "bundle": 2,
+     "word": "싱크대상판복원",
+     "path": "/map/안성시/당왕동",
+     "case": false
+    },
+    "area": {
+     "bundle": 3,
+     "word": "욕실타일보수",
+     "path": "/area/안성시/당왕동",
+     "case": true
+    },
+    "grid": {
+     "bundle": 1,
+     "word": "집보수",
+     "path": "/grid/안성시/당왕동",
+     "case": false
+    }
+   }
+  },
+  {
+   "n": 9,
+   "sido": "경기",
+   "sgg": "시흥시",
+   "dong": "능곡동",
+   "wave": 1,
+   "fact": {
+    "apts": 18,
+    "units": 8192,
+    "old20": 0,
+    "big": [
+     {
+      "name": "시흥장현 LH4단지",
+      "units": 996,
+      "year": 2019
+     },
+     {
+      "name": "장현제일풍경채센텀아파트",
+      "units": 698,
+      "year": 2020
+     },
+     {
+      "name": "시흥장현 리슈빌더스테이아파트",
+      "units": 651,
+      "year": 2019
+     }
+    ]
+   },
+   "posts": {
+    "map": {
+     "bundle": 3,
+     "word": "방문수리",
+     "path": "/map/시흥시/능곡동",
+     "case": false
+    },
+    "area": {
+     "bundle": 1,
+     "word": "집수리",
+     "path": "/area/시흥시/능곡동",
+     "case": false
+    },
+    "grid": {
+     "bundle": 2,
+     "word": "싱크대수리",
+     "path": "/grid/시흥시/능곡동",
+     "case": true
+    }
+   }
+  },
+  {
+   "n": 10,
+   "sido": "서울",
+   "sgg": "송파구",
+   "dong": "방이동",
+   "wave": 1,
+   "fact": {
+    "apts": 8,
+    "units": 7556,
+    "old20": 8,
+    "big": [
+     {
+      "name": "올림픽선수기자촌아파트",
+      "units": 5540,
+      "year": 1988
+     },
+     {
+      "name": "방이코오롱",
+      "units": 758,
+      "year": 1991
+     },
+     {
+      "name": "방이대림가락",
+      "units": 480,
+      "year": 1985
+     }
+    ]
+   },
+   "posts": {
+    "map": {
+     "bundle": 1,
+     "word": "집수리업체",
+     "path": "/map/송파구/방이동",
+     "case": false
+    },
+    "area": {
+     "bundle": 2,
+     "word": "현관문도색",
+     "path": "/area/송파구/방이동",
+     "case": true
+    },
+    "grid": {
+     "bundle": 3,
+     "word": "방문손잡이교체",
+     "path": "/grid/송파구/방이동",
+     "case": false
+    }
+   }
+  },
+  {
+   "n": 11,
+   "sido": "경기",
+   "sgg": "의정부시",
+   "dong": "장암동",
+   "wave": 1,
+   "fact": {
+    "apts": 11,
+    "units": 8130,
+    "old20": 7,
+    "big": [
+     {
+      "name": "장암주공2단지",
+      "units": 1661,
+      "year": 1993
+     },
+     {
+      "name": "장암동아",
+      "units": 1488,
+      "year": 1997
+     },
+     {
+      "name": "장암주공1단지",
+      "units": 1122,
+      "year": 1991
+     }
+    ]
+   },
+   "posts": {
+    "map": {
+     "bundle": 2,
+     "word": "인조대리석상판수리",
+     "path": "/map/의정부시/장암동",
+     "case": false
+    },
+    "area": {
+     "bundle": 3,
+     "word": "벽구멍메우기",
+     "path": "/area/의정부시/장암동",
+     "case": true
+    },
+    "grid": {
+     "bundle": 1,
+     "word": "원상복구",
+     "path": "/grid/의정부시/장암동",
+     "case": false
+    }
+   }
+  },
+  {
+   "n": 12,
+   "sido": "경기",
+   "sgg": "양평군",
+   "dong": "양평읍",
+   "wave": 1,
+   "fact": {
+    "apts": 0,
+    "units": 0,
+    "old20": 0,
+    "big": []
+   },
+   "posts": {
+    "map": {
+     "bundle": 3,
+     "word": "아트월타일보수",
+     "path": "/map/양평군/양평읍",
+     "case": true
+    },
+    "area": {
+     "bundle": 1,
+     "word": "부분수리",
+     "path": "/area/양평군/양평읍",
+     "case": false
+    },
+    "grid": {
+     "bundle": 2,
+     "word": "싱크대문짝수리",
+     "path": "/grid/양평군/양평읍",
+     "case": false
+    }
+   }
+  },
+  {
+   "n": 13,
+   "sido": "서울",
+   "sgg": "송파구",
+   "dong": "가락동",
+   "wave": 1,
+   "fact": {
+    "apts": 21,
+    "units": 18850,
+    "old20": 18,
+    "big": [
+     {
+      "name": "헬리오시티아파트",
+      "units": 9510,
+      "year": 2018
+     },
+     {
+      "name": "가락쌍용1차",
+      "units": 2064,
+      "year": 1997
+     },
+     {
+      "name": "가락래미안파크팰리스",
+      "units": 919,
+      "year": 2007
+     }
+    ]
+   },
+   "posts": {
+    "map": {
+     "bundle": 1,
+     "word": "이사원상복구",
+     "path": "/map/송파구/가락동",
+     "case": false
+    },
+    "area": {
+     "bundle": 2,
+     "word": "싱크대문짝교체",
+     "path": "/area/송파구/가락동",
+     "case": true
+    },
+    "grid": {
+     "bundle": 3,
+     "word": "방문구멍",
+     "path": "/grid/송파구/가락동",
+     "case": false
+    }
+   }
+  },
+  {
+   "n": 14,
+   "sido": "경기",
+   "sgg": "군포시",
+   "dong": "산본동",
+   "wave": 2,
+   "fact": {
+    "apts": 37,
+    "units": 35693,
+    "old20": 35,
+    "big": [
+     {
+      "name": "산본래미안하이어스",
+      "units": 2644,
+      "year": 2010
+     },
+     {
+      "name": "산본세종",
+      "units": 1827,
+      "year": 1994
+     },
+     {
+      "name": "산본13단지개나리",
+      "units": 1778,
+      "year": 1995
+     }
+    ]
+   },
+   "posts": {
+    "map": {
+     "bundle": 2,
+     "word": "현관문도색",
+     "path": "/map/군포시/산본동",
+     "case": true
+    },
+    "area": {
+     "bundle": 3,
+     "word": "방문구멍수리",
+     "path": "/area/군포시/산본동",
+     "case": false
+    },
+    "grid": {
+     "bundle": 1,
+     "word": "전세원상복구",
+     "path": "/grid/군포시/산본동",
+     "case": false
+    }
+   }
+  },
+  {
+   "n": 15,
+   "sido": "서울",
+   "sgg": "강남구",
+   "dong": "삼성동",
+   "wave": 2,
+   "fact": {
+    "apts": 24,
+    "units": 8289,
+    "old20": 16,
+    "big": [
+     {
+      "name": "삼성힐스테이트1단지",
+      "units": 1144,
+      "year": 2008
+     },
+     {
+      "name": "삼성동힐스테이트2단지",
+      "units": 926,
+      "year": 2008
+     },
+     {
+      "name": "삼성롯데캐슬프레미어",
+      "units": 713,
+      "year": 2007
+     }
+    ]
+   },
+   "posts": {
+    "map": {
+     "bundle": 3,
+     "word": "방문파손",
+     "path": "/map/강남구/삼성동",
+     "case": true
+    },
+    "area": {
+     "bundle": 1,
+     "word": "월세원상복구",
+     "path": "/area/강남구/삼성동",
+     "case": false
+    },
+    "grid": {
+     "bundle": 2,
+     "word": "싱크대상판깨짐",
+     "path": "/grid/강남구/삼성동",
+     "case": false
+    }
+   }
+  },
+  {
+   "n": 16,
+   "sido": "경기",
+   "sgg": "광주시",
+   "dong": "목현동",
+   "wave": 2,
+   "fact": {
+    "apts": 1,
+    "units": 294,
+    "old20": 1,
+    "big": [
+     {
+      "name": "목현신일해피트리",
+      "units": 294,
+      "year": 2002
+     }
+    ]
+   },
+   "posts": {
+    "map": {
+     "bundle": 1,
+     "word": "집보수",
+     "path": "/map/광주시/목현동",
+     "case": false
+    },
+    "area": {
+     "bundle": 2,
+     "word": "싱크대상판복원",
+     "path": "/area/광주시/목현동",
+     "case": true
+    },
+    "grid": {
+     "bundle": 3,
+     "word": "방문짝교체",
+     "path": "/grid/광주시/목현동",
+     "case": false
+    }
+   }
+  },
+  {
+   "n": 17,
+   "sido": "경기",
+   "sgg": "구리시",
+   "dong": "수택동",
+   "wave": 2,
+   "fact": {
+    "apts": 20,
+    "units": 8484,
+    "old20": 13,
+    "big": [
+     {
+      "name": "대림한숲",
+      "units": 956,
+      "year": 1995
+     },
+     {
+      "name": "수택엘지원앙",
+      "units": 824,
+      "year": 1995
+     },
+     {
+      "name": "e-편한세상 수택 센트럴파크 아파트",
+      "units": 733,
+      "year": 2020
+     }
+    ]
+   },
+   "posts": {
+    "map": {
+     "bundle": 2,
+     "word": "싱크대경첩수리",
+     "path": "/map/구리시/수택동",
+     "case": true
+    },
+    "area": {
+     "bundle": 3,
+     "word": "문틀수리",
+     "path": "/area/구리시/수택동",
+     "case": false
+    },
+    "grid": {
+     "bundle": 1,
+     "word": "집수리",
+     "path": "/grid/구리시/수택동",
+     "case": false
+    }
+   }
+  },
+  {
+   "n": 18,
+   "sido": "경기",
+   "sgg": "의정부시",
+   "dong": "용현동",
+   "wave": 2,
+   "fact": {
+    "apts": 16,
+    "units": 10296,
+    "old20": 12,
+    "big": [
+     {
+      "name": "탑석센트럴자이아파트",
+      "units": 2571,
+      "year": 2021
+     },
+     {
+      "name": "송산주공1차",
+      "units": 1551,
+      "year": 2002
+     },
+     {
+      "name": "용현현대1차",
+      "units": 986,
+      "year": 1992
+     }
+    ]
+   },
+   "posts": {
+    "map": {
+     "bundle": 3,
+     "word": "문지방수리",
+     "path": "/map/의정부시/용현동",
+     "case": false
+    },
+    "area": {
+     "bundle": 1,
+     "word": "집수리업체",
+     "path": "/area/의정부시/용현동",
+     "case": false
+    },
+    "grid": {
+     "bundle": 2,
+     "word": "인조대리석복원",
+     "path": "/grid/의정부시/용현동",
+     "case": true
+    }
+   }
+  },
+  {
+   "n": 19,
+   "sido": "경기",
+   "sgg": "하남시",
+   "dong": "덕풍동",
+   "wave": 2,
+   "fact": {
+    "apts": 29,
+    "units": 13699,
+    "old20": 13,
+    "big": [
+     {
+      "name": "더샵하남에디피스",
+      "units": 980,
+      "year": 2024
+     },
+     {
+      "name": "하남자이",
+      "units": 875,
+      "year": 2006
+     },
+     {
+      "name": "하남풍산참아름",
+      "units": 777,
+      "year": 2009
+     }
+    ]
+   },
+   "posts": {
+    "map": {
+     "bundle": 1,
+     "word": "원상복구",
+     "path": "/map/하남시/덕풍동",
+     "case": false
+    },
+    "area": {
+     "bundle": 2,
+     "word": "싱크대문짝수리",
+     "path": "/area/하남시/덕풍동",
+     "case": true
+    },
+    "grid": {
+     "bundle": 3,
+     "word": "문지방철거",
+     "path": "/grid/하남시/덕풍동",
+     "case": false
+    }
+   }
+  },
+  {
+   "n": 20,
+   "sido": "경기",
+   "sgg": "의왕시",
+   "dong": "고천동",
+   "wave": 2,
+   "fact": {
+    "apts": 4,
+    "units": 4462,
+    "old20": 0,
+    "big": [
+     {
+      "name": "오봉산마을1단지",
+      "units": 2200,
+      "year": 2020
+     },
+     {
+      "name": "의왕시청역 풍경채어바니티",
+      "units": 900,
+      "year": 2026
+     },
+     {
+      "name": "e편한세상고천파크루체",
+      "units": 870,
+      "year": 2023
+     }
+    ]
+   },
+   "posts": {
+    "map": {
+     "bundle": 2,
+     "word": "걸레받이수리",
+     "path": "/map/의왕시/고천동",
+     "case": false
+    },
+    "area": {
+     "bundle": 3,
+     "word": "문틀보수",
+     "path": "/area/의왕시/고천동",
+     "case": true
+    },
+    "grid": {
+     "bundle": 1,
+     "word": "부분수리",
+     "path": "/grid/의왕시/고천동",
+     "case": false
+    }
+   }
+  },
+  {
+   "n": 21,
+   "sido": "경기",
+   "sgg": "수원시 영통구",
+   "dong": "매탄동",
+   "wave": 2,
+   "fact": {
+    "apts": 26,
+    "units": 21754,
+    "old20": 24,
+    "big": [
+     {
+      "name": "매탄위브하늘채",
+      "units": 3391,
+      "year": 2008
+     },
+     {
+      "name": "매탄현대힐스테이트",
+      "units": 2328,
+      "year": 2006
+     },
+     {
+      "name": "매탄임광",
+      "units": 1320,
+      "year": 1990
+     }
+    ]
+   },
+   "posts": {
+    "map": {
+     "bundle": 3,
+     "word": "천장점검구",
+     "path": "/map/수원시-영통구/매탄동",
+     "case": true
+    },
+    "area": {
+     "bundle": 1,
+     "word": "이사원상복구",
+     "path": "/area/수원시-영통구/매탄동",
+     "case": false
+    },
+    "grid": {
+     "bundle": 2,
+     "word": "걸레받이교체",
+     "path": "/grid/수원시-영통구/매탄동",
+     "case": false
+    }
+   }
+  },
+  {
+   "n": 22,
+   "sido": "경기",
+   "sgg": "평택시",
+   "dong": "죽백동",
+   "wave": 2,
+   "fact": {
+    "apts": 9,
+    "units": 6755,
+    "old20": 0,
+    "big": [
+     {
+      "name": "중흥S-클래스에코시티 아파트",
+      "units": 1190,
+      "year": 2017
+     },
+     {
+      "name": "배다리마을5단지",
+      "units": 840,
+      "year": 2019
+     },
+     {
+      "name": "소사벌더샵마스터뷰아파트",
+      "units": 817,
+      "year": 2018
+     }
+    ]
+   },
+   "posts": {
+    "map": {
+     "bundle": 1,
+     "word": "전세원상복구",
+     "path": "/map/평택시/죽백동",
+     "case": false
+    },
+    "area": {
+     "bundle": 2,
+     "word": "싱크대수리",
+     "path": "/area/평택시/죽백동",
+     "case": false
+    },
+    "grid": {
+     "bundle": 3,
+     "word": "벽지보수",
+     "path": "/grid/평택시/죽백동",
+     "case": true
+    }
+   }
+  },
+  {
+   "n": 23,
+   "sido": "경기",
+   "sgg": "오산시",
+   "dong": "수청동",
+   "wave": 2,
+   "fact": {
+    "apts": 8,
+    "units": 4546,
+    "old20": 4,
+    "big": [
+     {
+      "name": "오산대우",
+      "units": 1144,
+      "year": 1993
+     },
+     {
+      "name": "오산대역 우미린",
+      "units": 990,
+      "year": 2004
+     },
+     {
+      "name": "더샵 오산 센트럴",
+      "units": 596,
+      "year": 2020
+     }
+    ]
+   },
+   "posts": {
+    "map": {
+     "bundle": 2,
+     "word": "현관문수리",
+     "path": "/map/오산시/수청동",
+     "case": false
+    },
+    "area": {
+     "bundle": 3,
+     "word": "문지방수리",
+     "path": "/area/오산시/수청동",
+     "case": true
+    },
+    "grid": {
+     "bundle": 1,
+     "word": "월세원상복구",
+     "path": "/grid/오산시/수청동",
+     "case": false
+    }
+   }
+  },
+  {
+   "n": 24,
+   "sido": "경기",
+   "sgg": "광주시",
+   "dong": "쌍령동",
+   "wave": 2,
+   "fact": {
+    "apts": 7,
+    "units": 3806,
+    "old20": 4,
+    "big": [
+     {
+      "name": "광주센트럴푸르지오",
+      "units": 1425,
+      "year": 2018
+     },
+     {
+      "name": "쌍령현대2차",
+      "units": 513,
+      "year": 2003
+     },
+     {
+      "name": "쌍령동성1차",
+      "units": 495,
+      "year": 2001
+     }
+    ]
+   },
+   "posts": {
+    "map": {
+     "bundle": 3,
+     "word": "방문짝교체",
+     "path": "/map/광주시/쌍령동",
+     "case": true
+    },
+    "area": {
+     "bundle": 1,
+     "word": "집보수",
+     "path": "/area/광주시/쌍령동",
+     "case": false
+    },
+    "grid": {
+     "bundle": 2,
+     "word": "싱크대문짝교체",
+     "path": "/grid/광주시/쌍령동",
+     "case": false
+    }
+   }
+  },
+  {
+   "n": 25,
+   "sido": "경기",
+   "sgg": "이천시",
+   "dong": "중리동",
+   "wave": 2,
+   "fact": {
+    "apts": 3,
+    "units": 1828,
+    "old20": 0,
+    "big": [
+     {
+      "name": "이천중리 우미린 트리쉐이드아파트",
+      "units": 849,
+      "year": 2026
+     },
+     {
+      "name": "이천중리 우미린 어반퍼스트아파트",
+      "units": 785,
+      "year": 2026
+     },
+     {
+      "name": "라온팰리스",
+      "units": 194,
+      "year": 2009
+     }
+    ]
+   },
+   "posts": {
+    "map": {
+     "bundle": 1,
+     "word": "집수리",
+     "path": "/map/이천시/중리동",
+     "case": false
+    },
+    "area": {
+     "bundle": 2,
+     "word": "싱크대문짝교체",
+     "path": "/area/이천시/중리동",
+     "case": true
+    },
+    "grid": {
+     "bundle": 3,
+     "word": "석고보드보수",
+     "path": "/grid/이천시/중리동",
+     "case": false
+    }
+   }
+  },
+  {
+   "n": 26,
+   "sido": "경기",
+   "sgg": "여주시",
+   "dong": "홍문동",
+   "wave": 3,
+   "fact": {
+    "apts": 4,
+    "units": 1669,
+    "old20": 4,
+    "big": [
+     {
+      "name": "홍문현대",
+      "units": 673,
+      "year": 1996
+     },
+     {
+      "name": "여주동원아파트",
+      "units": 504,
+      "year": 2001
+     },
+     {
+      "name": "상우1차",
+      "units": 336,
+      "year": 1993
+     }
+    ]
+   },
+   "posts": {
+    "map": {
+     "bundle": 2,
+     "word": "현관문수리",
+     "path": "/map/여주시/홍문동",
+     "case": true
+    },
+    "area": {
+     "bundle": 3,
+     "word": "벽파손수리",
+     "path": "/area/여주시/홍문동",
+     "case": false
+    },
+    "grid": {
+     "bundle": 1,
+     "word": "집수리업체",
+     "path": "/grid/여주시/홍문동",
+     "case": false
+    }
+   }
+  },
+  {
+   "n": 27,
+   "sido": "경기",
+   "sgg": "하남시",
+   "dong": "신장동",
+   "wave": 3,
+   "fact": {
+    "apts": 16,
+    "units": 9282,
+    "old20": 11,
+    "big": [
+     {
+      "name": "하남대명강변타운",
+      "units": 1369,
+      "year": 2007
+     },
+     {
+      "name": "하남호반써밋에듀파크",
+      "units": 999,
+      "year": 2021
+     },
+     {
+      "name": "백조현대",
+      "units": 880,
+      "year": 1994
+     }
+    ]
+   },
+   "posts": {
+    "map": {
+     "bundle": 3,
+     "word": "벽지보수",
+     "path": "/map/하남시/신장동",
+     "case": true
+    },
+    "area": {
+     "bundle": 1,
+     "word": "원상복구",
+     "path": "/area/하남시/신장동",
+     "case": false
+    },
+    "grid": {
+     "bundle": 2,
+     "word": "싱크대상판수리",
+     "path": "/grid/하남시/신장동",
+     "case": false
+    }
+   }
+  },
+  {
+   "n": 28,
+   "sido": "경기",
+   "sgg": "남양주시",
+   "dong": "다산동",
+   "wave": 3,
+   "fact": {
+    "apts": 53,
+    "units": 46298,
+    "old20": 8,
+    "big": [
+     {
+      "name": "다산지금 경기행복주택",
+      "units": 2078,
+      "year": 2022
+     },
+     {
+      "name": "다산센트럴파크",
+      "units": 2075,
+      "year": 2021
+     },
+     {
+      "name": "플루리움45단지아파트",
+      "units": 2042,
+      "year": 2000
+     }
+    ]
+   },
+   "posts": {
+    "map": {
+     "bundle": 1,
+     "word": "부분수리",
+     "path": "/map/남양주시/다산동",
+     "case": false
+    },
+    "area": {
+     "bundle": 2,
+     "word": "인조대리석수리",
+     "path": "/area/남양주시/다산동",
+     "case": true
+    },
+    "grid": {
+     "bundle": 3,
+     "word": "아트월타일보수",
+     "path": "/grid/남양주시/다산동",
+     "case": false
+    }
+   }
+  },
+  {
+   "n": 29,
+   "sido": "경기",
+   "sgg": "양주시",
+   "dong": "덕계동",
+   "wave": 3,
+   "fact": {
+    "apts": 24,
+    "units": 14857,
+    "old20": 10,
+    "big": [
+     {
+      "name": "양주회천25단지",
+      "units": 1474,
+      "year": 2026
+     },
+     {
+      "name": "회천파밀리에더퍼스트",
+      "units": 1304,
+      "year": 2024
+     },
+     {
+      "name": "회천베네스트하우스아파트",
+      "units": 995,
+      "year": 2023
+     }
+    ]
+   },
+   "posts": {
+    "map": {
+     "bundle": 2,
+     "word": "싱크대리폼",
+     "path": "/map/양주시/덕계동",
+     "case": true
+    },
+    "area": {
+     "bundle": 3,
+     "word": "천장수리",
+     "path": "/area/양주시/덕계동",
+     "case": false
+    },
+    "grid": {
+     "bundle": 1,
+     "word": "이사원상복구",
+     "path": "/grid/양주시/덕계동",
+     "case": false
+    }
+   }
+  },
+  {
+   "n": 30,
+   "sido": "서울",
+   "sgg": "양천구",
+   "dong": "신정동",
+   "wave": 3,
+   "fact": {
+    "apts": 58,
+    "units": 42396,
+    "old20": 46,
+    "big": [
+     {
+      "name": "목동14단지",
+      "units": 3100,
+      "year": 1987
+     },
+     {
+      "name": "신정양천",
+      "units": 2998,
+      "year": 1995
+     },
+     {
+      "name": "목동13단지",
+      "units": 2280,
+      "year": 1987
+     }
+    ]
+   },
+   "posts": {
+    "map": {
+     "bundle": 3,
+     "word": "천장석고보드보수",
+     "path": "/map/양천구/신정동",
+     "case": false
+    },
+    "area": {
+     "bundle": 1,
+     "word": "전세원상복구",
+     "path": "/area/양천구/신정동",
+     "case": false
+    },
+    "grid": {
+     "bundle": 2,
+     "word": "인조대리석수리",
+     "path": "/grid/양천구/신정동",
+     "case": false
+    }
+   }
+  },
+  {
+   "n": 31,
+   "sido": "경기",
+   "sgg": "부천시 원미구",
+   "dong": "중동",
+   "wave": 3,
+   "fact": {
+    "apts": 48,
+    "units": 37452,
+    "old20": 41,
+    "big": [
+     {
+      "name": "중동팰리스카운티",
+      "units": 3090,
+      "year": 2009
+     },
+     {
+      "name": "중동금강마을주공",
+      "units": 1962,
+      "year": 1994
+     },
+     {
+      "name": "설악마을주공아파트",
+      "units": 1590,
+      "year": 1993
+     }
+    ]
+   },
+   "posts": {
+    "map": {
+     "bundle": 1,
+     "word": "월세원상복구",
+     "path": "/map/부천시-원미구/중동",
+     "case": false
+    },
+    "area": {
+     "bundle": 2,
+     "word": "인조대리석복원",
+     "path": "/area/부천시-원미구/중동",
+     "case": false
+    },
+    "grid": {
+     "bundle": 3,
+     "word": "욕실타일보수",
+     "path": "/grid/부천시-원미구/중동",
+     "case": false
+    }
+   }
+  },
+  {
+   "n": 32,
+   "sido": "서울",
+   "sgg": "도봉구",
+   "dong": "창동",
+   "wave": 3,
+   "fact": {
+    "apts": 37,
+    "units": 27218,
+    "old20": 36,
+    "big": [
+     {
+      "name": "창동주공3단지",
+      "units": 2856,
+      "year": 1990
+     },
+     {
+      "name": "창동북한산아이파크",
+      "units": 2061,
+      "year": 2004
+     },
+     {
+      "name": "창동동아청솔",
+      "units": 1981,
+      "year": 1997
+     }
+    ]
+   },
+   "posts": {
+    "map": {
+     "bundle": 2,
+     "word": "인조대리석상판수리",
+     "path": "/map/도봉구/창동",
+     "case": false
+    },
+    "area": {
+     "bundle": 3,
+     "word": "타일깨짐보수",
+     "path": "/area/도봉구/창동",
+     "case": false
+    },
+    "grid": {
+     "bundle": 1,
+     "word": "집보수",
+     "path": "/grid/도봉구/창동",
+     "case": false
+    }
+   }
+  },
+  {
+   "n": 33,
+   "sido": "경기",
+   "sgg": "고양시 덕양구",
+   "dong": "행신동",
+   "wave": 3,
+   "fact": {
+    "apts": 47,
+    "units": 30755,
+    "old20": 36,
+    "big": [
+     {
+      "name": "능곡샘터마을2단지주공",
+      "units": 2416,
+      "year": 1996
+     },
+     {
+      "name": "행신햇빛23단지주공",
+      "units": 1813,
+      "year": 1996
+     },
+     {
+      "name": "행신햇빛마을20단지주공",
+      "units": 1713,
+      "year": 1997
+     }
+    ]
+   },
+   "posts": {
+    "map": {
+     "bundle": 3,
+     "word": "백시멘트보수",
+     "path": "/map/고양시-덕양구/행신동",
+     "case": false
+    },
+    "area": {
+     "bundle": 1,
+     "word": "집수리",
+     "path": "/area/고양시-덕양구/행신동",
+     "case": false
+    },
+    "grid": {
+     "bundle": 2,
+     "word": "싱크대문짝수리",
+     "path": "/grid/고양시-덕양구/행신동",
+     "case": false
+    }
+   }
+  },
+  {
+   "n": 34,
+   "sido": "서울",
+   "sgg": "관악구",
+   "dong": "봉천동",
+   "wave": 3,
+   "fact": {
+    "apts": 43,
+    "units": 29061,
+    "old20": 30,
+    "big": [
+     {
+      "name": "관악드림타운",
+      "units": 3544,
+      "year": 2003
+     },
+     {
+      "name": "관악현대",
+      "units": 2134,
+      "year": 1992
+     },
+     {
+      "name": "관악벽산블루밍",
+      "units": 2105,
+      "year": 2005
+     }
+    ]
+   },
+   "posts": {
+    "map": {
+     "bundle": 1,
+     "word": "집수리업체",
+     "path": "/map/관악구/봉천동",
+     "case": false
+    },
+    "area": {
+     "bundle": 2,
+     "word": "싱크대경첩수리",
+     "path": "/area/관악구/봉천동",
+     "case": false
+    },
+    "grid": {
+     "bundle": 3,
+     "word": "점검구설치",
+     "path": "/grid/관악구/봉천동",
+     "case": false
+    }
+   }
+  },
+  {
+   "n": 35,
+   "sido": "경기",
+   "sgg": "고양시 일산서구",
+   "dong": "일산동",
+   "wave": 3,
+   "fact": {
+    "apts": 47,
+    "units": 25063,
+    "old20": 42,
+    "big": [
+     {
+      "name": "일산후곡1112단지공무원아파트",
+      "units": 1554,
+      "year": 1995
+     },
+     {
+      "name": "일산동양",
+      "units": 954,
+      "year": 2004
+     },
+     {
+      "name": "일산후곡마을16단지동아코오롱",
+      "units": 948,
+      "year": 1995
+     }
+    ]
+   },
+   "posts": {
+    "map": {
+     "bundle": 2,
+     "word": "싱크대경첩교체",
+     "path": "/map/고양시-일산서구/일산동",
+     "case": false
+    },
+    "area": {
+     "bundle": 3,
+     "word": "천장점검구",
+     "path": "/area/고양시-일산서구/일산동",
+     "case": false
+    },
+    "grid": {
+     "bundle": 1,
+     "word": "원상복구",
+     "path": "/grid/고양시-일산서구/일산동",
+     "case": false
+    }
+   }
+  },
+  {
+   "n": 36,
+   "sido": "경기",
+   "sgg": "광명시",
+   "dong": "하안동",
+   "wave": 3,
+   "fact": {
+    "apts": 16,
+    "units": 26914,
+    "old20": 14,
+    "big": [
+     {
+      "name": "e편한세상센트레빌",
+      "units": 2815,
+      "year": 2010
+     },
+     {
+      "name": "하안12단지",
+      "units": 2392,
+      "year": 1990
+     },
+     {
+      "name": "하안주공3단지",
+      "units": 2220,
+      "year": 1989
+     }
+    ]
+   },
+   "posts": {
+    "map": {
+     "bundle": 3,
+     "word": "빨래건조대설치",
+     "path": "/map/광명시/하안동",
+     "case": false
+    },
+    "area": {
+     "bundle": 1,
+     "word": "부분수리",
+     "path": "/area/광명시/하안동",
+     "case": false
+    },
+    "grid": {
+     "bundle": 2,
+     "word": "싱크대상판깨짐",
+     "path": "/grid/광명시/하안동",
+     "case": false
+    }
+   }
+  },
+  {
+   "n": 37,
+   "sido": "경기",
+   "sgg": "용인시 수지구",
+   "dong": "죽전동",
+   "wave": 3,
+   "fact": {
+    "apts": 54,
+    "units": 21982,
+    "old20": 49,
+    "big": [
+     {
+      "name": "새터마을죽전힐스테이트",
+      "units": 1998,
+      "year": 2004
+     },
+     {
+      "name": "죽전건영캐스빌",
+      "units": 1254,
+      "year": 2004
+     },
+     {
+      "name": "현암마을동성2차",
+      "units": 838,
+      "year": 1999
+     }
+    ]
+   },
+   "posts": {
+    "map": {
+     "bundle": 1,
+     "word": "이사원상복구",
+     "path": "/map/용인시-수지구/죽전동",
+     "case": false
+    },
+    "area": {
+     "bundle": 2,
+     "word": "현관문도색",
+     "path": "/area/용인시-수지구/죽전동",
+     "case": false
+    },
+    "grid": {
+     "bundle": 3,
+     "word": "타일보수",
+     "path": "/grid/용인시-수지구/죽전동",
+     "case": false
+    }
+   }
+  },
+  {
+   "n": 38,
+   "sido": "경기",
+   "sgg": "안양시 동안구",
+   "dong": "호계동",
+   "wave": 3,
+   "fact": {
+    "apts": 57,
+    "units": 34752,
+    "old20": 40,
+    "big": [
+     {
+      "name": "평촌어바인퍼스트",
+      "units": 3850,
+      "year": 2021
+     },
+     {
+      "name": "평촌 센텀퍼스트",
+      "units": 2886,
+      "year": 2023
+     },
+     {
+      "name": "평촌트리지아 아파트",
+      "units": 2417,
+      "year": 2024
+     }
+    ]
+   },
+   "posts": {
+    "map": {
+     "bundle": 2,
+     "word": "방화문도색",
+     "path": "/map/안양시-동안구/호계동",
+     "case": false
+    },
+    "area": {
+     "bundle": 3,
+     "word": "부분도배",
+     "path": "/area/안양시-동안구/호계동",
+     "case": false
+    },
+    "grid": {
+     "bundle": 1,
+     "word": "전세원상복구",
+     "path": "/grid/안양시-동안구/호계동",
+     "case": false
+    }
+   }
+  },
+  {
+   "n": 39,
+   "sido": "경기",
+   "sgg": "성남시 분당구",
+   "dong": "정자동",
+   "wave": 4,
+   "fact": {
+    "apts": 29,
+    "units": 20607,
+    "old20": 27,
+    "big": [
+     {
+      "name": "분당 파크뷰",
+      "units": 1829,
+      "year": 2004
+     },
+     {
+      "name": "정자상록마을우성",
+      "units": 1762,
+      "year": 1994
+     },
+     {
+      "name": "정자한솔마을주공7차",
+      "units": 1668,
+      "year": 1994
+     }
+    ]
+   },
+   "posts": {
+    "map": {
+     "bundle": 3,
+     "word": "환풍기교체",
+     "path": "/map/성남시-분당구/정자동",
+     "case": false
+    },
+    "area": {
+     "bundle": 1,
+     "word": "월세원상복구",
+     "path": "/area/성남시-분당구/정자동",
+     "case": false
+    },
+    "grid": {
+     "bundle": 2,
+     "word": "현관문필름",
+     "path": "/grid/성남시-분당구/정자동",
+     "case": false
+    }
+   }
+  },
+  {
+   "n": 40,
+   "sido": "서울",
+   "sgg": "구로구",
+   "dong": "구로동",
+   "wave": 4,
+   "fact": {
+    "apts": 50,
+    "units": 20547,
+    "old20": 45,
+    "big": [
+     {
+      "name": "구로주공",
+      "units": 2126,
+      "year": 1986
+     },
+     {
+      "name": "구로두산",
+      "units": 1285,
+      "year": 1998
+     },
+     {
+      "name": "신도림태영타운",
+      "units": 1252,
+      "year": 2000
+     }
+    ]
+   },
+   "posts": {
+    "map": {
+     "bundle": 1,
+     "word": "집보수",
+     "path": "/map/구로구/구로동",
+     "case": false
+    },
+    "area": {
+     "bundle": 2,
+     "word": "몰딩수리",
+     "path": "/area/구로구/구로동",
+     "case": false
+    },
+    "grid": {
+     "bundle": 3,
+     "word": "방문교체",
+     "path": "/grid/구로구/구로동",
+     "case": false
+    }
+   }
+  },
+  {
+   "n": 41,
+   "sido": "서울",
+   "sgg": "강서구",
+   "dong": "가양동",
+   "wave": 4,
+   "fact": {
+    "apts": 22,
+    "units": 19343,
+    "old20": 21,
+    "big": [
+     {
+      "name": "가양5단지",
+      "units": 2411,
+      "year": 1992
+     },
+     {
+      "name": "가양7단지",
+      "units": 1998,
+      "year": 1992
+     },
+     {
+      "name": "가양4단지",
+      "units": 1998,
+      "year": 1992
+     }
+    ]
+   },
+   "posts": {
+    "map": {
+     "bundle": 2,
+     "word": "걸레받이수리",
+     "path": "/map/강서구/가양동",
+     "case": false
+    },
+    "area": {
+     "bundle": 3,
+     "word": "문고리교체",
+     "path": "/area/강서구/가양동",
+     "case": false
+    },
+    "grid": {
+     "bundle": 1,
+     "word": "집수리",
+     "path": "/grid/강서구/가양동",
+     "case": false
+    }
+   }
+  },
+  {
+   "n": 42,
+   "sido": "경기",
+   "sgg": "수원시 장안구",
+   "dong": "정자동",
+   "wave": 4,
+   "fact": {
+    "apts": 40,
+    "units": 26991,
+    "old20": 34,
+    "big": [
+     {
+      "name": "수원SK스카이뷰",
+      "units": 3498,
+      "year": 2013
+     },
+     {
+      "name": "북수원자이렉스비아",
+      "units": 2607,
+      "year": 2024
+     },
+     {
+      "name": "화서역 파크 푸르지오",
+      "units": 2355,
+      "year": 2021
+     }
+    ]
+   },
+   "posts": {
+    "map": {
+     "bundle": 3,
+     "word": "욕실환풍기교체",
+     "path": "/map/수원시-장안구/정자동",
+     "case": false
+    },
+    "area": {
+     "bundle": 1,
+     "word": "집수리업체",
+     "path": "/area/수원시-장안구/정자동",
+     "case": false
+    },
+    "grid": {
+     "bundle": 2,
+     "word": "걸레받이교체",
+     "path": "/grid/수원시-장안구/정자동",
+     "case": false
+    }
+   }
+  },
+  {
+   "n": 43,
+   "sido": "경기",
+   "sgg": "안산시 단원구",
+   "dong": "고잔동",
+   "wave": 4,
+   "fact": {
+    "apts": 29,
+    "units": 21994,
+    "old20": 23,
+    "big": [
+     {
+      "name": "호수공원아파트",
+      "units": 2073,
+      "year": 2001
+     },
+     {
+      "name": "안산레이크타운 푸르지오 아파트",
+      "units": 1569,
+      "year": 2016
+     },
+     {
+      "name": "고잔주공9단지",
+      "units": 1320,
+      "year": 1986
+     }
+    ]
+   },
+   "posts": {
+    "map": {
+     "bundle": 1,
+     "word": "원상복구",
+     "path": "/map/안산시-단원구/고잔동",
+     "case": false
+    },
+    "area": {
+     "bundle": 2,
+     "word": "싱크대수리",
+     "path": "/area/안산시-단원구/고잔동",
+     "case": false
+    },
+    "grid": {
+     "bundle": 3,
+     "word": "벽지보수",
+     "path": "/grid/안산시-단원구/고잔동",
+     "case": false
+    }
+   }
+  },
+  {
+   "n": 44,
+   "sido": "서울",
+   "sgg": "서초구",
+   "dong": "서초동",
+   "wave": 4,
+   "fact": {
+    "apts": 52,
+    "units": 21292,
+    "old20": 38,
+    "big": [
+     {
+      "name": "서초삼풍",
+      "units": 2390,
+      "year": 1988
+     },
+     {
+      "name": "서초그랑자이",
+      "units": 1446,
+      "year": 2021
+     },
+     {
+      "name": "래미안리더스원",
+      "units": 1317,
+      "year": 2020
+     }
+    ]
+   },
+   "posts": {
+    "map": {
+     "bundle": 2,
+     "word": "현관문수리",
+     "path": "/map/서초구/서초동",
+     "case": false
+    },
+    "area": {
+     "bundle": 3,
+     "word": "문틀보수",
+     "path": "/area/서초구/서초동",
+     "case": false
+    },
+    "grid": {
+     "bundle": 1,
+     "word": "부분수리",
+     "path": "/grid/서초구/서초동",
+     "case": false
+    }
+   }
+  },
+  {
+   "n": 45,
+   "sido": "경기",
+   "sgg": "파주시",
+   "dong": "금촌동",
+   "wave": 4,
+   "fact": {
+    "apts": 33,
+    "units": 15970,
+    "old20": 26,
+    "big": [
+     {
+      "name": "새꽃마을주공1단지",
+      "units": 1818,
+      "year": 2004
+     },
+     {
+      "name": "금촌후곡마을4단지",
+      "units": 1638,
+      "year": 2004
+     },
+     {
+      "name": "금촌쇠재마을5단지",
+      "units": 1402,
+      "year": 2004
+     }
+    ]
+   },
+   "posts": {
+    "map": {
+     "bundle": 3,
+     "word": "방문수리",
+     "path": "/map/파주시/금촌동",
+     "case": false
+    },
+    "area": {
+     "bundle": 1,
+     "word": "이사원상복구",
+     "path": "/area/파주시/금촌동",
+     "case": false
+    },
+    "grid": {
+     "bundle": 2,
+     "word": "싱크대문짝교체",
+     "path": "/grid/파주시/금촌동",
+     "case": false
+    }
+   }
+  },
+  {
+   "n": 46,
+   "sido": "서울",
+   "sgg": "중랑구",
+   "dong": "신내동",
+   "wave": 4,
+   "fact": {
+    "apts": 28,
+    "units": 18827,
+    "old20": 21,
+    "big": [
+     {
+      "name": "신내 데시앙포레",
+      "units": 1896,
+      "year": 2013
+     },
+     {
+      "name": "신내6단지",
+      "units": 1609,
+      "year": 1996
+     },
+     {
+      "name": "신내10단지",
+      "units": 1432,
+      "year": 1996
+     }
+    ]
+   },
+   "posts": {
+    "map": {
+     "bundle": 1,
+     "word": "전세원상복구",
+     "path": "/map/중랑구/신내동",
+     "case": false
+    },
+    "area": {
+     "bundle": 2,
+     "word": "싱크대리폼",
+     "path": "/area/중랑구/신내동",
+     "case": false
+    },
+    "grid": {
+     "bundle": 3,
+     "word": "방문손잡이교체",
+     "path": "/grid/중랑구/신내동",
+     "case": false
+    }
+   }
+  },
+  {
+   "n": 47,
+   "sido": "서울",
+   "sgg": "금천구",
+   "dong": "시흥동",
+   "wave": 4,
+   "fact": {
+    "apts": 25,
+    "units": 14885,
+    "old20": 23,
+    "big": [
+     {
+      "name": "관악벽산타운5단지",
+      "units": 2810,
+      "year": 2004
+     },
+     {
+      "name": "관악산벽산타운1단지",
+      "units": 1772,
+      "year": 2000
+     },
+     {
+      "name": "남서울힐스테이트",
+      "units": 1764,
+      "year": 2014
+     }
+    ]
+   },
+   "posts": {
+    "map": {
+     "bundle": 2,
+     "word": "방화문수리",
+     "path": "/map/금천구/시흥동",
+     "case": false
+    },
+    "area": {
+     "bundle": 3,
+     "word": "문짝수리",
+     "path": "/area/금천구/시흥동",
+     "case": false
+    },
+    "grid": {
+     "bundle": 1,
+     "word": "월세원상복구",
+     "path": "/grid/금천구/시흥동",
+     "case": false
+    }
+   }
+  },
+  {
+   "n": 48,
+   "sido": "경기",
+   "sgg": "안산시 상록구",
+   "dong": "사동",
+   "wave": 4,
+   "fact": {
+    "apts": 23,
+    "units": 20477,
+    "old20": 19,
+    "big": [
+     {
+      "name": "그랑시티자이아파트",
+      "units": 3728,
+      "year": 2020
+     },
+     {
+      "name": "그랑시티자이2차아파트",
+      "units": 2872,
+      "year": 2020
+     },
+     {
+      "name": "안산고잔6차푸르지오",
+      "units": 1790,
+      "year": 2005
+     }
+    ]
+   },
+   "posts": {
+    "map": {
+     "bundle": 3,
+     "word": "방문짝수리",
+     "path": "/map/안산시-상록구/사동",
+     "case": false
+    },
+    "area": {
+     "bundle": 1,
+     "word": "집보수",
+     "path": "/area/안산시-상록구/사동",
+     "case": false
+    },
+    "grid": {
+     "bundle": 2,
+     "word": "싱크대상판수리",
+     "path": "/grid/안산시-상록구/사동",
+     "case": false
+    }
+   }
+  },
+  {
+   "n": 49,
+   "sido": "서울",
+   "sgg": "강북구",
+   "dong": "미아동",
+   "wave": 4,
+   "fact": {
+    "apts": 27,
+    "units": 20718,
+    "old20": 15,
+    "big": [
+     {
+      "name": "SK북한산시티아파트",
+      "units": 3830,
+      "year": 2004
+     },
+     {
+      "name": "벽산라이브파크",
+      "units": 1585,
+      "year": 2004
+     },
+     {
+      "name": "SK북한산시티임대",
+      "units": 1497,
+      "year": 2004
+     }
+    ]
+   },
+   "posts": {
+    "map": {
+     "bundle": 1,
+     "word": "집수리",
+     "path": "/map/강북구/미아동",
+     "case": false
+    },
+    "area": {
+     "bundle": 2,
+     "word": "싱크대상판교체",
+     "path": "/area/강북구/미아동",
+     "case": false
+    },
+    "grid": {
+     "bundle": 3,
+     "word": "방문구멍",
+     "path": "/grid/강북구/미아동",
+     "case": false
+    }
+   }
+  },
+  {
+   "n": 50,
+   "sido": "경기",
+   "sgg": "안양시 만안구",
+   "dong": "안양동",
+   "wave": 4,
+   "fact": {
+    "apts": 51,
+    "units": 26587,
+    "old20": 32,
+    "big": [
+     {
+      "name": "래미안안양메가트리아",
+      "units": 4250,
+      "year": 2016
+     },
+     {
+      "name": "안양역푸르지오더샵",
+      "units": 2736,
+      "year": 2024
+     },
+     {
+      "name": "안양동삼성래미안",
+      "units": 1998,
+      "year": 2002
+     }
+    ]
+   },
+   "posts": {
+    "map": {
+     "bundle": 2,
+     "word": "싱크대상판복원",
+     "path": "/map/안양시-만안구/안양동",
+     "case": false
+    },
+    "area": {
+     "bundle": 3,
+     "word": "방문구멍수리",
+     "path": "/area/안양시-만안구/안양동",
+     "case": false
+    },
+    "grid": {
+     "bundle": 1,
+     "word": "집수리업체",
+     "path": "/grid/안양시-만안구/안양동",
+     "case": false
+    }
+   }
+  }
+ ]
+}
