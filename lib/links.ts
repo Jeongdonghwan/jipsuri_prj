@@ -11,7 +11,7 @@ export function isLive(href: string): boolean {
     for (const p of getPosts()) live.add(`/blog/${p.slug}/`);
     for (const x of getQnas()) live.add(`/qna/${x.slug}/`);
     for (const p of OPEN_PAGES) live.add(`/${p.slug}/`);
-    for (const c of openCities()) live.add(cityPath(c));
+    for (const c of openCities()) live.add(cityPath(c) + '/');
     for (const k of Object.keys(SVC)) live.add(`/service/${k}/`);
   }
   let h = href.split('#')[0];

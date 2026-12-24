@@ -92,7 +92,9 @@ def main():
         today = (datetime.datetime.now(datetime.timezone.utc) + datetime.timedelta(hours=9)).date()
         wave = max(1, status(json.loads((ROOT / 'data' / 'drip.json').read_text(encoding='utf-8')), today)[0])
     written = {f.stem for f in (ROOT / 'content' / 'pages').glob('*.json')}
-    pages = [p for p in data['pages'] if p['wave'] <= wave and (p.get('mode') == 'compose' or p['slug'] in written)]  # lib/data.ts OPEN_PAGES 와 같은 조건
+    bd = os.environ.get('BUILD_DATE') or (datetime.datetime.now(datetime.timezone.utc) + datetime.timedelta(hours=9)).date().isoformat()
+    wopen = {x['slug'] for x in json.loads((ROOT / 'data' / 'written.json').read_text(encoding='utf-8'))['items'] if x['date'] and x['date'] <= bd}
+    pages = [p for p in data['pages'] if p['slug'] in wopen]  # lib/data.ts OPEN_PAGES 와 같은 조건
     cities = sorted({p['city'] for p in pages})
     svc = {'집수리': '집수리 부분 수리·원상복구', '싱크대': '싱크대 상판·문짝 수리', '방문·문틀': '방문·문틀·문지방 수리', '현관문·방화문': '현관문·방화문 도색·수리',
            '벽·천장': '벽 구멍·석고보드·부분 도배', '몰딩·바닥': '몰딩·걸레받이·마루 보수', '욕실·타일': '욕실 타일·환풍기 보수', '설치·기타': '점검구·건조대 설치'}

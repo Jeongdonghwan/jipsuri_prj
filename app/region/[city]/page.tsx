@@ -45,11 +45,11 @@ export default function CityPage({ params }: { params: { city: string } }) {
   return (
     <main>
       <JsonLd data={[
-        breadcrumbJsonLd([{ name: '홈', path: '/' }, { name: '수리 지역', path: '/area/' }, ...(sido !== c ? [{ name: `${sido} 집수리`, path: cityEncodedPath(sido) }] : []), { name: `${c} 집수리`, path: url }]),
+        breadcrumbJsonLd([{ name: '홈', path: '/main' }, { name: '수리 지역', path: '/region' }, ...(sido !== c ? [{ name: `${sido} 집수리`, path: cityEncodedPath(sido) }] : []), { name: `${c} 집수리`, path: url }]),
         itemListJsonLd(pages.slice(0, 60).map((p) => ({ name: p.kw, path: pageEncodedPath(p) }))),
       ]} />
       <PhotoTop photo={pickPhoto(`area-${c}`)} className="page-hero">
-        <nav className="crumbs" aria-label="경로"><Link href="/" prefetch={false}>홈</Link><span>/</span><Link href="/area/" prefetch={false}>수리 지역</Link>{sido !== c && <><span>/</span><Link href={cityPath(sido)} prefetch={false}>{sido}</Link></>}</nav>
+        <nav className="crumbs" aria-label="경로"><Link href="/main" prefetch={false}>홈</Link><span>/</span><Link href="/region" prefetch={false}>수리 지역</Link>{sido !== c && <><span>/</span><Link href={cityPath(sido)} prefetch={false}>{sido}</Link></>}</nav>
         <h1 className="page-title">{c} 집수리 부분 수리·원상복구</h1>
         <p className="page-lead">{c}에서 싱크대 상판과 문짝, 방문, 현관문, 벽, 타일의 파손을 필요한 부분만 고칩니다. 아래에서 수리 종류를 고르면 그 주제로 쓴 글이 나옵니다.</p>
         <Actions />
@@ -81,7 +81,6 @@ export default function CityPage({ params }: { params: { city: string } }) {
             <ul className="area-list">{below.map((x) => <li key={x}><Link href={cityPath(x)} prefetch={false}>{x}</Link></li>)}</ul>
           </div>}
           <p className="x-updated">최종 수정 <time dateTime={UPDATED}>{UPDATED}</time></p>
-          <p><Link className="btn-text" href="/service/" prefetch={false}>수리 종류 보기<IconArrow /></Link></p>
         </div>
       </section>
     </main>

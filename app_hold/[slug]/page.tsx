@@ -1,8 +1,8 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
-import { OPEN_PAGES, getPage, pagePath, pageEncodedPath, cityPath, cityEncodedPath, related } from '../../lib/data';
-import { ray, SVC, SVC_ORDER } from '../../lib/compose';
+import { OPEN_PAGES, getPage, writtenDate, pagePath, pageEncodedPath, cityPath, cityEncodedPath, related } from '../../lib/data';
+import { ray } from '../../lib/compose';
 import { breadcrumbJsonLd, faqJsonLd, itemListJsonLd, serviceJsonLd, webPageJsonLd } from '../../lib/jsonld';
 import { BRAND, UPDATED, shareMeta } from '../../lib/site';
 import { pickCase, pickPhoto } from '../../lib/photos';
@@ -57,13 +57,13 @@ export default function KeywordPage({ params }: { params: { slug: string } }) {
           webPageJsonLd({ name: r.title, description: r.description, path }),
           serviceJsonLd({ name: p.kw, type: r.svc.name, description: r.description, path, area: p.label }),
           faqJsonLd(r.faq),
-          itemListJsonLd(relList.length ? relList : SVC_ORDER.map((k) => ({ name: SVC[k].name, path: `/service/${encodeURIComponent(k)}/` }))),
+          itemListJsonLd(relList),
         ]}
       />
 
       <PhotoTop photo={pickPhoto(p.slug, p.service)} className="hero">
         <nav className="crumbs" aria-label="경로">
-          <Link href="/" prefetch={false}>홈</Link><span>/</span>{p.sido !== p.city && <><Link href={cityPath(p.sido)} prefetch={false}>{p.sido}</Link><span>/</span></>}<Link href={cityPath(p.city)} prefetch={false}>{p.city}</Link><span>/</span><Link href={`/service/${p.service}/`} prefetch={false}>{r.svc.short}</Link>
+          <Link href="/main" prefetch={false}>홈</Link><span>/</span>{p.sido !== p.city && <><Link href={cityPath(p.sido)} prefetch={false}>{p.sido}</Link><span>/</span></>}<Link href={cityPath(p.city)} prefetch={false}>{p.city}</Link><span>/</span><span>{r.svc.short}</span>
         </nav>
         <p className="eye">{r.cat}</p>
         <h1 className="ray-h1"><span>{p.kw}</span>{r.h1sub && <>{' '}<span className="hero-sub">{r.h1sub}</span></>}</h1>
@@ -102,16 +102,13 @@ export default function KeywordPage({ params }: { params: { slug: string } }) {
           <h2>{p.kw} 관련 안내</h2>
           <div className="related">
             {groups.map((g) => <div key={g.h}><h3>{g.h}</h3><ul>{g.items.map((x) => <li key={x.slug}><Link href={pagePath(x)} prefetch={false}>{x.kw}<IconArrow /></Link></li>)}</ul></div>)}
-            <div><h3>수리 종류</h3><ul>
-              {SVC_ORDER.map((k) => <li key={k}><Link href={`/service/${k}/`} prefetch={false}>{SVC[k].name}<IconArrow /></Link></li>)}
-            </ul></div>
             <div><h3>함께 보기</h3><ul>
               <li><Link href={cityPath(p.city)} prefetch={false}>{p.city} 지역 페이지 전체<IconArrow /></Link></li>
-              <li><Link href="/qna/" prefetch={false}>자주 묻는 질문<IconArrow /></Link></li>
-              <li><Link href="/about/" prefetch={false}>{BRAND} 소개<IconArrow /></Link></li>
+              <li><Link href="/region" prefetch={false}>서울·경기 수리 지역<IconArrow /></Link></li>
+              <li><Link href="/intro" prefetch={false}>{BRAND} 소개<IconArrow /></Link></li>
             </ul></div>
           </div>
-          <p className="x-updated">최종 수정 <time dateTime={UPDATED}>{UPDATED}</time></p>
+          <p className="x-updated">최종 수정 <time dateTime={writtenDate(p) || UPDATED}>{writtenDate(p) || UPDATED}</time></p>
         </section>
       </div>
 

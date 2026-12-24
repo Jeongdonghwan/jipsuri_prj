@@ -10,9 +10,9 @@ export const CONTACT = { phone: '010-2249-3196', blog: 'https://blog.naver.com/s
 
 // 순차 오픈: 이 묶음 이하의 페이지만 빌드·사이트맵·내부링크에 포함된다 (data/drip.json: 첫날 30쪽, 그 뒤 하루 100쪽 — 묶음 56개)
 import drip from '../data/drip.json';
-const kstToday = (process.env.BUILD_DATE || new Date(Date.now() + 9 * 3600e3).toISOString()).slice(0, 10);
+export const BUILD_DATE = (process.env.BUILD_DATE || new Date(Date.now() + 9 * 3600e3).toISOString()).slice(0, 10);
 export const OPEN_WAVE = Number(process.env.OPEN_WAVE) ||
-  Math.max(1, Math.min(drip.maxWave, Math.floor((Date.parse(kstToday) - Date.parse(drip.launch)) / 864e5 / drip.everyDays) + 1));
+  Math.max(1, Math.min(drip.maxWave, Math.floor((Date.parse(BUILD_DATE) - Date.parse(drip.launch)) / 864e5 / drip.everyDays) + 1));
 
 export const UPDATED = '2026-12-23'; // 본문 개정일 — 본문·title·h1 을 바꾼 날 올린다(sitemap lastmod·화면 '최종 수정'·dateModified 가 여기서 나온다)
 

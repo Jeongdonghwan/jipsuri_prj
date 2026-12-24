@@ -3,7 +3,7 @@
 // 글 파일이 없는 쪽은 열지 않으므로(lib/data.ts OPEN_PAGES) 여기까지 오지 않는다.
 import fs from 'fs';
 import path from 'path';
-import { Page } from './data';
+import { Page, writtenDate } from './data';
 import { CONTACT, kwTitle } from './site';
 import { SVC } from './svc';
 import { composed } from './combo';
@@ -38,7 +38,7 @@ function describe(p: Page, sub: string): string {
 
 const cache = new Map<string, ReturnType<typeof build>>();
 function build(p: Page) {
-  const w: Written = p.mode === 'compose' ? composed(p) : JSON.parse(fs.readFileSync(path.join(process.cwd(), 'content', 'pages', `${p.slug}.json`), 'utf8'));
+  const w: Written = !writtenDate(p) ? composed(p) : JSON.parse(fs.readFileSync(path.join(process.cwd(), 'content', 'pages', `${p.slug}.json`), 'utf8'));
   const svc = SVC[p.service];
   const facts: [string, string][] = [
     ['작업', svc.one],

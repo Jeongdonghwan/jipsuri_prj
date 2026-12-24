@@ -7,9 +7,12 @@ import { breadcrumbJsonLd, itemListJsonLd } from '../../lib/jsonld';
 import { BRAND, CONTACT, REGIONS, shareMeta } from '../../lib/site';
 import { CASES_PH, photo } from '../../lib/photos';
 import { Actions, BeforeAfter, JsonLd, PhotoTop } from '../../components/Common';
+// 키워드 쪽(/<키워드>)도 이 자리에서 낸다 — 화면은 app_hold/[slug]/page.tsx 그대로(2026-12-24)
+import KeywordPage, { generateMetadata as keywordMeta } from '../../app_hold/[slug]/page';
+import { OPEN_PAGES } from '../../lib/data';
 
 export const dynamicParams = false;
-export const generateStaticParams = () => ROUTES.map((route) => ({ route }));
+export const generateStaticParams = () => [...ROUTES.map((route) => ({ route: route as string })), ...OPEN_PAGES.map((p) => ({ route: p.slug }))];
 
 const META: Record<Route, { title: string; desc: string; h1: string; lead: string }> = {
   map: { title: `${REGIONS} 집수리 지역 찾기 | 집수리업체·싱크대수리·타일보수·현관문수리`, desc: `${REGIONS} 집수리 글을 시·구·동으로 찾습니다. 집수리, 싱크대수리, 현관문수리, 타일보수 글이 동마다 있습니다. 문자 ${CONTACT.phone}`,
@@ -22,7 +25,7 @@ const META: Record<Route, { title: string; desc: string; h1: string; lead: strin
 
 export function generateMetadata({ params }: { params: { route: Route } }): Metadata {
   const m = META[params.route];
-  if (!m) return {};
+  if (!m) return keywordMeta({ params: { slug: params.route } });
   return { title: m.title, description: m.desc, alternates: { canonical: `/${params.route}` }, ...shareMeta(params.route, m.h1, { title: m.title, description: m.desc, url: `/${params.route}` }) };
 }
 
@@ -31,7 +34,7 @@ const groupBy = <T,>(xs: T[], f: (x: T) => string) => xs.reduce<[string, T[]][]>
 
 export default function List({ params }: { params: { route: Route } }) {
   const route = params.route;
-  if (!ROUTES.includes(route)) notFound();
+  if (!ROUTES.includes(route)) return <KeywordPage params={{ slug: route }} />;
   const m = META[route];
   const posts = testOf(route);
   return (

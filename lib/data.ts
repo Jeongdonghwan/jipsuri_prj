@@ -2,7 +2,8 @@ import fs from 'fs';
 import path from 'path';
 // 데이터 로더 — data/site-pages.json(키워드 페이지 5,500 · scripts/build_pages.py). 빌드 전용. 전부 조합기 글(mode 'compose').
 import pagesData from '../data/site-pages.json';
-import { OPEN_WAVE } from './site';
+import queue from '../data/written.json';
+import { BUILD_DATE } from './site';
 
 export interface Page {
   n: number; no: number; kw: string; slug: string; label: string; place: string; city: string;
@@ -13,15 +14,20 @@ export interface Page {
 export const ALL_PAGES = pagesData.pages as Page[];
 export const SIDO = pagesData.sido as string[];
 const CITIES = pagesData.cities as Record<string, string[]>;
-// 새로 쓴 글(content/pages/<slug>.json)이 있는 쪽만 연다 — 어느 묶음이든 글 없이는 열지 않는다(composer-patterns §5-7)
-const written = new Set(fs.existsSync(path.join(process.cwd(), 'content', 'pages')) ? fs.readdirSync(path.join(process.cwd(), 'content', 'pages')).map((f) => f.normalize('NFC')) : []);
-export const OPEN_PAGES = ALL_PAGES.filter((p) => p.wave <= OPEN_WAVE && (p.mode === 'compose' || written.has(`${p.slug}.json`)));
+// 새로 쓴 글(content/pages/<slug>.json, composer-patterns §5-7): data/written.json 에 공개일이 잡혔고 그날이 된 쪽만 연다.
+// 목록에 올리고 날짜를 잡는 것은 scripts/queue_written.py(점검을 통과한 글만, 하루 perDay 쪽). 조합기 글은 열지 않는다(2026-12-24).
+const WDIR = path.join(process.cwd(), 'content', 'pages');
+const wfiles = new Set(fs.existsSync(WDIR) ? fs.readdirSync(WDIR).map((f) => f.normalize('NFC').replace(/\.json$/, '')) : []);
+const WDATE = new Map((queue.items as { slug: string; date: string | null }[]).filter((x) => x.date && x.date <= BUILD_DATE && wfiles.has(x.slug)).map((x) => [x.slug, x.date as string]));
+export const writtenDate = (p: Page) => WDATE.get(p.slug);
+export const OPEN_PAGES = ALL_PAGES.filter((p) => WDATE.has(p.slug));
 
-export const pagePath = (p: Page) => `/${p.slug}/`;
-export const pageEncodedPath = (p: Page) => `/${encodeURIComponent(p.slug)}/`;
+// 주소 끝에 / 없음(next.config trailingSlash false). 지역 허브는 /region (/area 는 주소 시험의 목록이 쓴다)
+export const pagePath = (p: Page) => `/${p.slug}`;
+export const pageEncodedPath = (p: Page) => `/${encodeURIComponent(p.slug)}`;
 export const citySlug = (city: string) => city.replace(/ /g, '-');   // '경기 광주' → '경기-광주'
-export const cityPath = (city: string) => `/area/${citySlug(city)}/`;
-export const cityEncodedPath = (city: string) => `/area/${encodeURIComponent(citySlug(city))}/`;
+export const cityPath = (city: string) => `/region/${citySlug(city)}`;
+export const cityEncodedPath = (city: string) => `/region/${encodeURIComponent(citySlug(city))}`;
 
 const bySlug = new Map(OPEN_PAGES.map((p) => [p.slug, p]));
 export function getPage(slug: string): Page | undefined {
