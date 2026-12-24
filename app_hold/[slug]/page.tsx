@@ -3,6 +3,7 @@ import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { OPEN_PAGES, getPage, writtenDate, pagePath, pageEncodedPath, cityPath, cityEncodedPath, related } from '../../lib/data';
 import { ray } from '../../lib/compose';
+import { Rich } from '../../components/Rich';
 import { breadcrumbJsonLd, faqJsonLd, itemListJsonLd, serviceJsonLd, webPageJsonLd } from '../../lib/jsonld';
 import { BRAND, UPDATED, shareMeta } from '../../lib/site';
 import { pickCase, pickPhoto } from '../../lib/photos';
@@ -84,7 +85,7 @@ export default function KeywordPage({ params }: { params: { slug: string } }) {
           {r.sections.map((x) => (
             <section key={x.h} data-reveal>
               <h2>{x.h}</h2>
-              <p>{x.p}</p>
+              <Rich text={x.p} />
             </section>
           ))}
         </article>
