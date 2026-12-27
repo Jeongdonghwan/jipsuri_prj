@@ -10,7 +10,7 @@ import { composed } from './combo';
 
 export { SVC, SVC_ORDER } from './svc';
 
-interface Written { h1sub: string; lead: string; summary: string; sections: { h: string; p: string }[]; faq: { q: string; a: string }[] }
+interface Written { v?: number; desc?: string; h1sub: string; lead: string; summary: string; sections: { h: string; p: string }[]; faq: { q: string; a: string }[] }
 const sents = (t: string) => t.split(/(?<=[.?!])\s+/).map((x) => x.trim()).filter(Boolean);
 const UNIT: Record<string, string> = { '시·도': '시·도', '시·군': '시·군', 구: '구', 일반구: '구' };
 
@@ -47,7 +47,7 @@ function build(p: Page) {
     ['문의', `문자 ${CONTACT.phone} → 지역 이름·사진 2장 → 수리 가능 여부·견적`],
   ];
   const h1sub = subOf(p, w.h1sub);
-  return { ...w, h1sub, title: kwTitle(p.kw, h1sub), cat: `${p.sido} · ${UNIT[p.unit]} · ${svc.short}`, facts, svc, description: describe(p, h1sub) };
+  return { ...w, h1sub, title: kwTitle(p.kw, h1sub, w.v === 3 ? ', ' : ' '), cat: `${p.sido} · ${UNIT[p.unit]} · ${svc.short}`, facts, svc, description: w.desc || describe(p, h1sub) };
 }
 export function ray(p: Page) {
   let r = cache.get(p.slug);
