@@ -18,6 +18,7 @@ def v2(w, kw, e):
     """v: 2 인 글(2026-12-24 '블로그처럼'): 스킬 composer-patterns 에 있는 것만 잰다 — 절 7~8(§5-7 4·9), 절마다 4문장 이상·문단 6문장 이하(§5-4),
     키워드 든 절 제목 2개 이하·키워드 20회 이하(§5-6), FAQ 5·답 3문장 이상(§5-4), 접속어 시작·같은 끝맺음 3회(§5-6). 우리가 덧붙였던 분량 상한·lead 2문장·키워드 하한·지역 이름 횟수는 재지 않는다."""
     sec, faq = w['sections'], w['faq']
+    if re.search(r'\d[\d,]*\s*(곳|개 ?단지|세대)', json.dumps(w, ensure_ascii=False)): e.append('단지·세대 수 숫자(통계 나열 금지 — 숫자 없이 쓸모 있는 말로)')
     if not 1 <= len(sents(w['lead'])) <= 3: e.append(f"lead {len(sents(w['lead']))}문장(1~3)")
     if not 7 <= len(sec) <= 8: e.append(f'절 {len(sec)}개')
     if sum(kw in x['h'] for x in sec) > 2: e.append('키워드 든 절 제목 3개 이상')
