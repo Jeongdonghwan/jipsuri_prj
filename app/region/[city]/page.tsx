@@ -19,7 +19,7 @@ const meta = (c: string) => {
   for (const w of WORDS.slice(1)) if (`${title}·${w}`.length <= 40) title += `·${w}`;
   const r = R[c];
   const fact = r ? `${r.full} 아파트 ${r.apts.toLocaleString()}단지 가운데 ${r.old20.toLocaleString()}곳이 지은 지 20년이 넘었습니다.` : `${c === '서울' ? '25개 구' : '31개 시·군'} 어디든 사진으로 먼저 확인합니다.`;
-  const description = [`${c} 집수리 부분 수리·원상복구. ${fact} 싱크대·방문·현관문·벽·타일. 문자 ${CONTACT.phone}`, `${c} 집수리 부분 수리·원상복구. ${fact} 문자 ${CONTACT.phone}`, `${c} 집수리 부분 수리·원상복구. 싱크대·방문·현관문·벽·타일을 필요한 곳만 고칩니다. 문자 ${CONTACT.phone}`].find((d) => d.length <= 80)!;
+  const description = [`${c} 집수리 부분 수리·원상복구. ${fact} 싱크대·방문·현관문·벽·타일을 고칩니다.`, `${c} 집수리 부분 수리·원상복구. ${fact} 파손된 곳만 고칩니다.`, `${c} 집수리 부분 수리·원상복구. 싱크대·방문·현관문·벽·타일을 필요한 곳만 고칩니다. 사진으로 먼저 확인합니다.`].find((d) => d.length <= 80)!;
   return { title, description };
 };
 

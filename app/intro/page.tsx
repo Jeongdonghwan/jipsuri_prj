@@ -7,7 +7,7 @@ import { photo } from '../../lib/photos';
 import { Actions, JsonLd, PhotoTop, Side } from '../../components/Common';
 
 const TITLE = `${BRAND} 소개 | ${REGIONS} 집수리업체 부분 수리·이사 원상복구`;
-const DESC = `${BRAND}은 ${REGIONS}에서 싱크대·방문·현관문·벽·타일의 파손을 필요한 부분만 고치는 집수리 업체입니다. 문자 ${CONTACT.phone}`;
+const DESC = `${BRAND}은 ${REGIONS}에서 싱크대·방문·현관문·벽·타일의 파손을 필요한 부분만 고치는 집수리 업체입니다. 이사 전 원상복구도 합니다.`;
 export const metadata: Metadata = {
   title: TITLE, description: DESC, alternates: { canonical: '/intro' },
   ...shareMeta('home', `${BRAND} 소개`, { title: TITLE, description: DESC, url: '/intro' }),

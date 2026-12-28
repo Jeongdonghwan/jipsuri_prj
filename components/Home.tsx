@@ -11,7 +11,7 @@ import { Actions, BeforeAfter, IconArrow, JsonLd, SectionHead } from './Common';
 
 // title·description: 영업 지역 + 검색되는 말(seo-meta, 네이버 월 검색수 2026-12-22 조회: 집수리·타일보수·싱크대수리·현관문수리·부분도배)
 const HOME_TITLE = `${REGIONS} 집수리·싱크대수리·타일보수·현관문수리·부분도배·방문수리`;
-const HOME_DESC = `${REGIONS} 집수리 부분 수리·원상복구. 싱크대 상판, 방문, 현관문, 벽 구멍, 타일을 필요한 곳만 고칩니다. 문자 ${CONTACT.phone}`;
+const HOME_DESC = `${REGIONS} 집수리 부분 수리·원상복구. 싱크대 상판, 방문, 현관문, 벽 구멍, 타일을 필요한 곳만 고칩니다. 사진을 보고 수리가 되는지부터 답합니다.`;
 export const homeMetadata: Metadata = {
   title: HOME_TITLE,
   description: HOME_DESC,

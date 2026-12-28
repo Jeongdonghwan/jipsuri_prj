@@ -22,15 +22,15 @@ const subOf = (p: Page, s: string) => {
   return a.join(' ');
 };
 
-// description 45~80자(§5-3): 키워드 → 같은 작업 묶음의 다른 검색어 2~3개 → 이 쪽 사실(h1 수식어) → 전화
+// description 45~80자(§5-3): 키워드 → 같은 작업 묶음의 다른 검색어 2~3개 → 이 쪽 사실(h1 수식어) → 수리 방식 한마디
 function describe(p: Page, sub: string): string {
   const skip = (x: string) => p.kw.includes(x) || p.word.includes(x) || x.includes(p.word);
   let rels = SVC[p.service].words.filter((x) => !skip(x));
   if (rels.length < 2) rels = [...rels, ...['집수리', '부분수리', '원상복구'].filter((x) => !skip(x) && !rels.includes(x))];
-  const tail = `문자 ${CONTACT.phone}`;
-  let best = `${p.kw} — ${sub}. ${tail}`;
-  for (let k = 1; k <= Math.min(3, rels.length); k++) for (const mid of [' ', ' 사진 두 장으로 먼저 확인합니다. ']) {
-    const d = `${p.kw} — ${rels.slice(0, k).join('·')}도 함께 봅니다. ${sub}.${mid}${tail}`;
+  // 전화번호는 적지 않는다(2026-12-28, seo-meta). 남는 자리는 이 쪽 사실 뒤에 수리 방식 한마디로 채운다
+  let best = `${p.kw} — ${sub}.`;
+  for (let k = 0; k <= Math.min(3, rels.length); k++) for (const mid of ['', ' 필요한 부분만 고칩니다.', ' 사진 두 장으로 먼저 확인합니다.', ' 사진 두 장으로 먼저 확인하고 필요한 부분만 고칩니다.']) {
+    const d = `${p.kw} — ${k ? `${rels.slice(0, k).join('·')}도 함께 봅니다. ` : ''}${sub}.${mid}`;
     if (d.length <= 80 && d.length > best.length) best = d;
   }
   return best;
