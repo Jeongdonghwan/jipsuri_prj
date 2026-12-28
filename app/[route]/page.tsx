@@ -5,7 +5,7 @@ import { notFound } from 'next/navigation';
 import { ROUTES, ROUTE_NAME, Route, testOf, linkName, encPath, testOg, TestPost } from '../../lib/test';
 import { breadcrumbJsonLd, itemListJsonLd } from '../../lib/jsonld';
 import { BRAND, CONTACT, REGIONS, shareMeta } from '../../lib/site';
-import { CASES_PH, photo } from '../../lib/photos';
+import { CASES_PH, svcPhoto } from '../../lib/photos';
 import { Actions, BeforeAfter, JsonLd, PhotoTop } from '../../components/Common';
 // 키워드 쪽(/<키워드>)도 이 자리에서 낸다 — 화면은 app_hold/[slug]/page.tsx 그대로(2026-12-24)
 import KeywordPage, { generateMetadata as keywordMeta } from '../../app_hold/[slug]/page';
@@ -41,7 +41,7 @@ export default function List({ params }: { params: { route: Route } }) {
     <main>
       <JsonLd data={[breadcrumbJsonLd([{ name: '홈', path: '/main' }, { name: ROUTE_NAME[route], path: `/${route}` }]),
         itemListJsonLd(posts.map((p) => ({ name: linkName(p), path: encPath(p.path), image: `/og/${encodeURIComponent(testOg(p))}.jpg` })))]} />
-      <PhotoTop photo={photo('p02')} className="page-hero">
+      <PhotoTop photo={svcPhoto({ map: '현관문·방화문', area: '방문·문틀', grid: '싱크대' }[route])} className="page-hero">
         <nav className="crumbs" aria-label="경로"><Link href="/main" prefetch={false}>홈</Link><span>/</span><span>{ROUTE_NAME[route]}</span></nav>
         <h1 className="page-title">{m.h1}</h1>
         <p className="page-lead">{groupBy(posts, (p) => p.sido).map(([sido, xs]) => `${sido} ${xs.length}개 동`).join(' · ')}</p>

@@ -1,5 +1,5 @@
 // 공통 UI — 이모지 없이 선 아이콘. 사진은 public/img 의 블로그 작업 사진(목록 CREDITS.json)만 쓴다.
-// 참고: homeco.kr 화면(짙은 히어로 + 파란 강조 + 밝은 회색 면 + 둥근 카드). 문의는 문자(사진)가 먼저, 전화가 다음.
+// 참고: shinteather.com(2026-12-28 캡처) — 흰 머리말 + 남색·파랑, 사진 가득한 첫 화면, 작업 사진 카드 8칸. 문구·사진·코드는 가져오지 않음. 문의는 문자(사진)가 먼저, 전화가 다음.
 import Link from 'next/link';
 import { BRAND, CONTACT, REGIONS, UPDATED, tel, sms } from '../lib/site';
 import { SVC, SVC_ORDER, PREP } from '../lib/svc';
@@ -40,7 +40,7 @@ export const Actions = ({ children }: { children?: React.ReactNode }) => (
 export const Shot = ({ p, lazy = true, kw }: { p: Photo; lazy?: boolean; kw?: string }) => (
   <img src={`/img/${p.file}`} alt={`${kw ? `${kw} ` : ''}${p.alt}`} width={p.w} height={p.h} loading={lazy ? 'lazy' : undefined} />
 );
-// 페이지 머리 — 짙은 바탕 위에 작업 사진
+// 페이지 머리 — 남색 바탕, 오른쪽에 그 글의 작업 사진(휴대폰에서는 사진이 제목 위)
 export const PhotoTop = ({ photo, children, className = '' }: { photo: Photo; children: React.ReactNode; className?: string }) => (
   <section className={`ptop ${className}`}>
     <div className="ptop-bg"><Shot p={photo} lazy={false} /></div>
@@ -73,9 +73,9 @@ export const SectionHead = ({ no, title, sub }: { no: string; title: React.React
 // 로고 표식: 파란 바탕에 집
 export const LogoMark = () => (
   <svg className="logo-img" width="36" height="36" viewBox="0 0 64 64" role="img" aria-label={`${BRAND} 로고`}>
-    <rect width="64" height="64" rx="15" fill="#1668f5" />
+    <rect width="64" height="64" rx="6" fill="#1f5fc4" />
     <path d="M29.2 10.2a4.5 4.5 0 0 1 5.6 0L52.5 24.6a4.5 4.5 0 0 1 1.5 3.4V48a5.5 5.5 0 0 1-5.5 5.5h-33A5.5 5.5 0 0 1 10 48V28a4.5 4.5 0 0 1 1.5-3.4z" fill="#fff" />
-    <g transform="rotate(38 32 34)"><circle cx="32" cy="26" r="8.5" fill="#1668f5" /><path d="M29 16h6v9.5h-6z" fill="#fff" /><path d="M28.5 31h7v14.5a3.5 3.5 0 0 1-7 0z" fill="#1668f5" /></g>
+    <g transform="rotate(38 32 34)"><circle cx="32" cy="26" r="8.5" fill="#1f5fc4" /><path d="M29 16h6v9.5h-6z" fill="#fff" /><path d="M28.5 31h7v14.5a3.5 3.5 0 0 1-7 0z" fill="#1f5fc4" /></g>
   </svg>
 );
 

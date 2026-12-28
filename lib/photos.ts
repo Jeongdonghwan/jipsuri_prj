@@ -18,4 +18,19 @@ export const pickCase = (seed: string, service?: string, skip = 0): Case => {
 export interface Photo { file: string; alt: string; w: number; h: number }
 export const HERO: Photo = { file: 'hero.webp', alt: '싱크대 문짝을 부분 교체한 주방', w: 1600, h: 1000 };
 export const photo = (_id?: string) => HERO;
-export const pickPhoto = (_seed?: string, _tag?: string, _skip = 0) => HERO;
+
+// 작업 묶음별 대표 사진(수리 후) — 메인 작업 카드·글 머리. 물건이 또렷이 보이는 사진으로 골랐다(2026-12-28 눈으로 확인).
+// '집수리'는 묶음에 든 사진이 없어 가장 가까운 것(용인 기흥 방문짝 교체 — 집 안이 같이 보임)을 쓴다.
+export const SVC_CASE: Record<string, string> = { 집수리: 'c22', 싱크대: 'c11', '방문·문틀': 'c06', '현관문·방화문': 'c17', '벽·천장': 'c37', '몰딩·바닥': 'c39', '욕실·타일': 'c46', '설치·기타': 'c02' };
+export const caseOf = (id: string) => CASES_PH.find((c) => c.id === id)!;
+export const afterPhoto = (c: Case): Photo => ({ file: c.after, alt: `${c.place} ${c.title} 수리 후`, w: 900, h: 900 });
+export const svcCase = (service?: string) => caseOf(SVC_CASE[service || ''] || SVC_CASE.집수리);
+export const svcPhoto = (service?: string) => afterPhoto(svcCase(service));
+// 검색 단어 → 작업 묶음. ponytail: 단어 이름으로 가르는 정규식 — 단어가 늘어 틀리기 시작하면 data/site-pages.json 의 service 로 바꾼다
+export const wordService = (word: string) =>
+  /점검구|건조대/.test(word) ? '설치·기타' : /싱크대|인조대리석/.test(word) ? '싱크대' : /현관문|방화문/.test(word) ? '현관문·방화문'
+  : /방문|문짝|문틀|문지방|문고리/.test(word) ? '방문·문틀' : /몰딩|걸레받이/.test(word) ? '몰딩·바닥' : /타일보수|욕실|환풍기|백시멘트|타일깨짐/.test(word) ? '욕실·타일'
+  : /벽|석고|도배|천장|아트월/.test(word) ? '벽·천장' : '집수리';
+// 메인 첫 화면 띠 — 수리 뒤 사진 넷
+export const HERO_STRIP = ['c06', 'c11', 'c17', 'c49'].map(caseOf);
+export const pickPhoto = (_seed?: string, tag?: string, _skip = 0) => (tag && SVC_CASE[tag] ? svcPhoto(tag) : HERO);
