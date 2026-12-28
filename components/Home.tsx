@@ -1,4 +1,4 @@
-// 메인 — 첫 화면(사진을 화면 가득 깔고 그 위에 제목·버튼) · 작업 종류 8칸(한 장짜리 사진) · 최근 작업(수리 전·후) · 문자 보내는 법(짙은 띠) · 지역 · 질문
+// 메인 — 첫 화면(작업 모습 사진을 화면 가득 깔고 밝은 왼쪽에 제목·버튼) · 작업 종류 8칸(한 장짜리 사진) · 최근 작업(수리 전·후) · 문자 보내는 법(짙은 띠) · 지역 · 질문
 // 화면 구성 참고: shinteather.com (2026-12-28 캡처로 확인 — 톤·배치만, 문구·사진은 가져오지 않음). 사실 근거: FACTS.md(집수리신선생 블로그). 가격·보증·후기·건수 없음.
 import type { Metadata } from 'next';
 import Link from 'next/link';
@@ -6,7 +6,7 @@ import { SVC, SVC_ORDER, PREP } from '../lib/svc';
 import { ROUTES, ROUTE_NAME, testOf, linkName, encPath, testOg } from '../lib/test';
 import { BRAND, CONTACT, REGIONS, shareMeta, sms } from '../lib/site';
 import { faqJsonLd, itemListJsonLd } from '../lib/jsonld';
-import { CASES_PH, HERO } from '../lib/photos';
+import { CASES_PH } from '../lib/photos';
 import { Actions, BeforeAfter, IconArrow, JsonLd, SectionHead } from './Common';
 
 // title·description: 영업 지역 + 검색되는 말(seo-meta, 네이버 월 검색수 2026-12-22 조회: 집수리·타일보수·싱크대수리·현관문수리·부분도배)
@@ -22,6 +22,9 @@ export const homeMetadata: Metadata = {
 
 // 작업 종류 칸 — 한 장짜리 큰 사진(수리 뒤). 전·후 비교는 아래 '수리 전과 후' 구역에서만 보여 준다(2026-12-28 사진을 눈으로 보고 고름)
 const SVC_SHOT: Record<string, string> = { 집수리: 'c16', 싱크대: 'c11', '방문·문틀': 'c40', '현관문·방화문': 'c17', '벽·천장': 'c13', '몰딩·바닥': 'c39', '욕실·타일': 'c05', '설치·기타': 'c36' };
+
+// 작업 모습 사진 두 장 — 사용자가 준 AI 생성 사진(2026-12-28). 화면 분위기용으로만 쓰고, 실제 작업 사례·직원 사진처럼 적지 않는다(곳·날짜·이름 없음)
+const WORK = { kitchen: { file: 'work-kitchen.webp', alt: '주방 싱크대 문짝을 고치는 작업 모습', w: 1672, h: 941 }, door: { file: 'work-door.webp', alt: '방문 손잡이를 고치는 작업 모습', w: 1400, h: 788 } };
 
 const FAQ = [
   { q: '어떤 수리를 맡길 수 있나요?', a: '집수리신선생은 전체 교체가 아닌 부분 수리와 원상복구를 합니다. 싱크대 상판과 문짝, 방문과 문틀, 현관문 도색, 벽과 석고보드, 몰딩과 걸레받이, 욕실 타일과 환풍기, 천장 점검구 설치가 주로 하는 일입니다.' },
@@ -45,7 +48,7 @@ export function Home() {
       <JsonLd data={[faqJsonLd(FAQ), itemListJsonLd(top.map((p) => ({ name: linkName(p), path: encPath(p.path), image: `/og/${encodeURIComponent(testOg(p))}.jpg` })))]} />
 
       <section className="hm-hero">
-        <img className="hm-hero-bg" src={`/img/${HERO.file}`} alt={HERO.alt} width={HERO.w} height={HERO.h} />
+        <img className="hm-hero-bg" src={`/img/${WORK.kitchen.file}`} alt={WORK.kitchen.alt} width={WORK.kitchen.w} height={WORK.kitchen.h} />
         <div className="wrap hm-hero-tx">
           <p className="eye">{REGIONS.replace(/·/g, ' · ')} 집수리</p>
           <h1><span>교체 말고 부분 수리</span>{' '}<span className="hero-sub">싱크대 · 방문 · 현관문 · 벽 · 타일 원상복구</span></h1>
@@ -80,13 +83,12 @@ export function Home() {
       </section>
 
       <section className="prep">
-        <div className="wrap prep-in">
-          <div data-reveal>
-            <h2>견적은 문자로 받습니다</h2>
-            <p>아래 네 가지를 보내 주시면 부분 수리가 되는지와 비용을 답해 드립니다.</p>
-            <a className="prep-tel" href={sms}>{CONTACT.phone}</a>
-          </div>
-          <ul className="prep-list reveal-group">
+        <img className="prep-ph" src={`/img/${WORK.door.file}`} alt={WORK.door.alt} width={WORK.door.w} height={WORK.door.h} loading="lazy" />
+        <div className="prep-tx">
+          <h2>견적은 문자로 받습니다</h2>
+          <p>아래 네 가지를 보내 주시면 부분 수리가 되는지와 비용을 답해 드립니다.</p>
+          <a className="prep-tel" href={sms}>{CONTACT.phone}</a>
+          <ul className="prep-list">
             {PREP.map(([t, d]) => <li key={t}><b>{t}</b><span>{d}</span></li>)}
           </ul>
         </div>

@@ -65,19 +65,19 @@ h1, h2, h3 { font-weight: 800; line-height: 1.28; letter-spacing: -.025em; color
 .hm-area b { color: var(--ink); font-weight: 600; margin-left: 6px; }
 
 
-/* 메인 첫 화면 — 사진(1600px)을 화면 가득 깔고 남색 막 한 겹 위에 제목·버튼 */
-.hm-hero { position: relative; display: flex; align-items: center; min-height: 640px; background: var(--ink); color: #fff; overflow: hidden; }
-.hm-hero-bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
-.hm-hero::after { content: ''; position: absolute; inset: 0; background: rgba(13, 24, 46, .66); }
+/* 메인 첫 화면 — 작업 모습 사진(1672px)을 화면 가득. 사진 왼쪽이 밝은 벽이라 흰 막을 왼쪽에만 얹고 짙은 글자를 올린다 */
+.hm-hero { position: relative; display: flex; align-items: center; min-height: 640px; background: #eceeef; overflow: hidden; }
+.hm-hero-bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 60% center; }
+.hm-hero::after { content: ''; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(255, 255, 255, .9) 0, rgba(255, 255, 255, .72) 36%, rgba(255, 255, 255, 0) 58%); }
 .hm-hero-tx { position: relative; z-index: 1; padding: 96px 0 104px; }
-.hm-hero-tx > * { max-width: 720px; }
-.hm-hero .eye { color: #9cc0ff; }
-.hm-hero h1 { font-size: clamp(40px, 5.4vw, 72px); line-height: 1.14; color: #fff; }
+.hm-hero-tx > * { max-width: 520px; }
+.hm-hero .eye { color: var(--blue-d); }
+.hm-hero h1 { font-size: clamp(38px, 4.6vw, 62px); line-height: 1.16; }
 .hm-hero h1 > span { display: block; }
-.hm-hero .hero-sub { color: #cfe0ff; }
-.hm-hero .hm-lead { color: #e3e9f2; }
-.hm-area { margin-top: 28px; font-size: 14.5px; color: #b9c6da; }
-.hm-area b { color: #fff; font-weight: 600; margin-left: 6px; }
+.hm-hero .btn-ghost { background: #fff; color: var(--ink); border: 1px solid var(--line); }
+.hm-hero .btn-ghost:hover { background: var(--ink); color: #fff; }
+.hm-area { margin-top: 28px; font-size: 14.5px; color: #4a5568; }
+.hm-area b { color: var(--ink); font-weight: 600; margin-left: 6px; }
 
 /* 작업 종류 8칸 — 칸마다 수리 뒤 사진 한 장, 아래에 이름과 고치는 것 한 줄 */
 .svc8 { padding: 84px 0 92px; }
@@ -127,13 +127,15 @@ h1, h2, h3 { font-weight: 800; line-height: 1.28; letter-spacing: -.025em; color
 .jobs a svg { margin-top: 6px; }
 
 /* 문자 보내는 법 — 짙은 띠 */
-.prep { background: var(--ink); color: #fff; padding: 84px 0; }
+.prep { display: grid; grid-template-columns: 1fr 1fr; background: var(--ink); color: #fff; }
+.prep-ph { width: 100%; height: 100%; min-height: 560px; object-fit: cover; object-position: 100% center; }
+.prep-tx { padding: 80px max(20px, calc((100vw - var(--w)) / 2)) 80px 64px; }
 .prep-in { display: grid; grid-template-columns: 1fr 1.5fr; gap: 56px; align-items: start; }
 .prep h2 { font-size: clamp(26px, 3vw, 38px); color: #fff; }
 .prep h2 + p { margin-top: 14px; color: #c7d0dc; }
 .prep-tel { display: inline-block; margin-top: 24px; font-size: clamp(32px, 4vw, 48px); font-weight: 800; line-height: 1.1; letter-spacing: -.03em; text-decoration: none; color: #7fb0ff; }
 .prep-tel:hover { color: #fff; }
-.prep-list { display: grid; grid-template-columns: 1fr 1fr; gap: 0 36px; border-top: 2px solid #fff; }
+.prep-list { display: grid; grid-template-columns: 1fr 1fr; gap: 0 36px; margin-top: 36px; border-top: 2px solid #fff; }
 .prep-list li { display: grid; gap: 4px; align-content: start; padding: 20px 0; border-bottom: 1px solid rgba(255, 255, 255, .16); }
 .prep-list b { font-size: 18px; }
 .prep-list span { font-size: 15.5px; line-height: 1.6; color: #b9c2ce; }
@@ -295,8 +297,13 @@ h1, h2, h3 { font-weight: 800; line-height: 1.28; letter-spacing: -.025em; color
   .nav-call { font-size: 15px; padding: 8px 12px; }
   .nav-m { display: flex; justify-content: space-between; padding: 9px 0 11px; font-size: 15px; font-weight: 600; border-top: 1px solid var(--line); }
   .nav-m a { text-decoration: none; }
-  .hm-hero { min-height: 0; }
-  .hm-hero-tx { padding: 56px 0 60px; }
+  .hm-hero { display: block; min-height: 0; background: #fff; }
+  .hm-hero-bg { position: static; height: auto; aspect-ratio: 4 / 3; object-position: 80% center; }
+  .hm-hero::after { content: none; }
+  .hm-hero-tx { padding: 26px 0 44px; }
+  .prep { grid-template-columns: 1fr; }
+  .prep-ph { min-height: 0; aspect-ratio: 16 / 10; }
+  .prep-tx { padding: 44px 20px 52px; }
   .svc8 { padding: 52px 0 60px; }
   .svc8 h2 { margin-bottom: 22px; }
   .svc8 ul { grid-template-columns: 1fr 1fr; gap: 26px 12px; }
@@ -308,7 +315,6 @@ h1, h2, h3 { font-weight: 800; line-height: 1.28; letter-spacing: -.025em; color
   .sh { margin-bottom: 30px; }
   .cases { gap: 28px 14px; }
   .ba figcaption b { font-size: 16px; }
-  .prep { padding: 56px 0; }
   .prep-in { gap: 32px; }
   .more-cols, .foot-grid, .related { gap: 0; }
   .more-cols > div + div, .related > div + div, .foot-grid > * + * { margin-top: 32px; }
