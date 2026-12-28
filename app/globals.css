@@ -65,57 +65,30 @@ h1, h2, h3 { font-weight: 800; line-height: 1.28; letter-spacing: -.025em; color
 .hm-area b { color: var(--ink); font-weight: 600; margin-left: 6px; }
 
 
-/* 메인 첫 화면 — 시안 a: 흰 바탕, 왼쪽 제목, 수리 전·후 사진이 화면 오른쪽 끝까지 닿는다(사진 900px, 한 장 폭 500px 안쪽) */
-.hm-hero .eye { color: var(--blue-d); }
-.hm-hero h1 { font-size: clamp(36px, 4.5vw, 60px); line-height: 1.16; }
+/* 메인 첫 화면 — 사진(1600px)을 화면 가득 깔고 남색 막 한 겹 위에 제목·버튼 */
+.hm-hero { position: relative; display: flex; align-items: center; min-height: 640px; background: var(--ink); color: #fff; overflow: hidden; }
+.hm-hero-bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.hm-hero::after { content: ''; position: absolute; inset: 0; background: rgba(13, 24, 46, .66); }
+.hm-hero-tx { position: relative; z-index: 1; padding: 96px 0 104px; }
+.hm-hero-tx > * { max-width: 720px; }
+.hm-hero .eye { color: #9cc0ff; }
+.hm-hero h1 { font-size: clamp(40px, 5.4vw, 72px); line-height: 1.14; color: #fff; }
 .hm-hero h1 > span { display: block; }
-.hm-hero-ph { position: relative; display: grid; grid-template-columns: 1fr 1fr; gap: 3px; }
-.hm-hero-ph div { position: relative; overflow: hidden; }
-.hm-hero-ph img { width: 100%; height: 100%; object-fit: cover; }
-.hm-hero-ph span { position: absolute; left: 0; top: 0; padding: 6px 16px; font-size: 15px; font-weight: 700; color: #fff; background: rgba(17, 32, 59, .78); }
-.hm-hero-ph .ba-after { background: var(--blue); }
-.hm-hero-ph figcaption { position: absolute; right: 0; bottom: 0; padding: 6px 14px; color: #fff; background: rgba(17, 32, 59, .78); }
-.hm-area { margin-top: 28px; font-size: 14.5px; color: var(--muted); }
-.hm-area b { color: var(--ink); font-weight: 600; margin-left: 6px; }
-.va .hm-hero { display: grid; grid-template-columns: max(20px, calc((100vw - var(--w)) / 2)) minmax(0, 500px) minmax(0, 1fr); align-items: stretch; border-bottom: 1px solid var(--line); }
-.va .hm-hero-tx { grid-column: 2; padding: 76px 0 80px; }
-.va .hm-hero-ph { grid-column: 3; margin-left: 60px; min-height: 540px; max-height: 640px; }
-.va .hm-hero .btn-ghost { background: var(--gray); color: var(--ink); }
-.va .hm-hero .btn-ghost:hover { background: var(--ink); color: #fff; }
-/* 시안 b: 남색 머리에 가운데 제목, 사진 한 쌍이 남색과 흰 면에 반씩 걸친다 */
-.vb .hm-hero { background: var(--ink); padding-top: 72px; text-align: center; }
-.vb .hm-hero-tx { width: min(820px, 100% - 40px); margin-inline: auto; }
-.vb .hm-hero .eye { color: #7fb0ff; }
-.vb .hm-hero h1 { color: #fff; }
-.vb .hm-hero .hero-sub { color: #9cc0ff; }
-.vb .hm-lead { color: #c7d0dc; }
-.vb .hm-hero .actions { justify-content: center; }
-.vb .hm-area { color: #9aa6b8; }
-.vb .hm-area b { color: #fff; }
-.vb .hm-hero-ph { width: min(var(--w), 100% - 40px); margin: 52px auto -150px; }
-.vb .hm-hero-ph img { aspect-ratio: 3 / 2; }
-.vb .svc8 { padding-top: 226px; }
+.hm-hero .hero-sub { color: #cfe0ff; }
+.hm-hero .hm-lead { color: #e3e9f2; }
+.hm-area { margin-top: 28px; font-size: 14.5px; color: #b9c6da; }
+.hm-area b { color: #fff; font-weight: 600; margin-left: 6px; }
 
-/* 작업 종류 8칸 — 칸마다 수리 전(왼쪽)·후(오른쪽)를 반씩, 아래에 이름과 고치는 것 한 줄 */
+/* 작업 종류 8칸 — 칸마다 수리 뒤 사진 한 장, 아래에 이름과 고치는 것 한 줄 */
 .svc8 { padding: 84px 0 92px; }
 .svc8 h2 { font-size: clamp(26px, 3.2vw, 40px); margin-bottom: 34px; }
-.svc8 a { text-decoration: none; color: var(--ink); }
-.sv-ph { position: relative; display: grid; grid-template-columns: 1fr 1fr; gap: 2px; overflow: hidden; border-radius: var(--r); background: var(--gray); }
-.sv-ph img { width: 100%; height: 100%; aspect-ratio: 2 / 3; object-fit: cover; transition: transform .6s var(--ease); }
-.svc8 a:hover .sv-ph img { transform: scale(1.05); }
+.svc8 ul { display: grid; grid-template-columns: repeat(4, 1fr); gap: 36px 18px; }
+.svc8 a { display: grid; gap: 14px; text-decoration: none; color: var(--ink); }
+.svc8 img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: var(--r); background: var(--gray); }
 .sv-tx { display: grid; gap: 2px; }
 .sv-tx b { font-size: 21px; font-weight: 800; letter-spacing: -.02em; transition: color .2s; }
 .svc8 a:hover .sv-tx b { color: var(--blue); }
 .sv-tx small { font-size: 14.5px; color: var(--muted); line-height: 1.5; }
-.va .svc8 ul { display: grid; grid-template-columns: repeat(4, 1fr); gap: 36px 18px; }
-.va .svc8 a { display: grid; gap: 14px; }
-.va .svc8 a > svg { display: none; }
-.vb .svc8 ul { display: grid; grid-template-columns: 1fr 1fr; gap: 0 48px; border-top: 2px solid var(--ink); }
-.vb .svc8 a { display: grid; grid-template-columns: 148px 1fr 20px; gap: 22px; align-items: center; padding: 16px 0; border-bottom: 1px solid var(--line); }
-.vb .sv-ph img { aspect-ratio: 3 / 4; }
-.vb .svc8 a > svg { transition: transform .25s var(--ease); }
-.vb .svc8 a:hover > svg { transform: translateX(5px); }
-
 /* 구역 */
 .sec { padding: 96px 0; }
 .sec-gray { background: var(--gray); }
@@ -127,7 +100,7 @@ h1, h2, h3 { font-weight: 800; line-height: 1.28; letter-spacing: -.025em; color
 
 
 /* 작업 사례 — 수리 전후 한 쌍 */
-.cases { display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px 24px; }
+.cases { display: grid; grid-template-columns: repeat(2, 1fr); gap: 48px 28px; }
 .ba-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 3px; border-radius: 2px; overflow: hidden; background: var(--gray); }
 .ba-pair div { position: relative; overflow: hidden; }
 .ba-pair img { width: 100%; aspect-ratio: 1; object-fit: cover; transition: transform .6s var(--ease); }
@@ -322,25 +295,14 @@ h1, h2, h3 { font-weight: 800; line-height: 1.28; letter-spacing: -.025em; color
   .nav-call { font-size: 15px; padding: 8px 12px; }
   .nav-m { display: flex; justify-content: space-between; padding: 9px 0 11px; font-size: 15px; font-weight: 600; border-top: 1px solid var(--line); }
   .nav-m a { text-decoration: none; }
-  .va .hm-hero { display: flex; flex-direction: column-reverse; }
-  .va .hm-hero-tx { padding: 26px 20px 44px; }
-  .va .hm-hero-ph { margin-left: 0; min-height: 0; }
-  .hm-hero-ph img { aspect-ratio: 1; }
-  .vb .hm-hero { padding-top: 0; display: flex; flex-direction: column-reverse; text-align: left; }
-  .vb .hm-hero-tx { padding: 26px 0 44px; }
-  .vb .hm-hero .actions { justify-content: flex-start; }
-  .vb .hm-hero-ph { width: 100%; margin: 0; }
-  .vb .hm-hero-ph img { aspect-ratio: 1; }
-  .vb .svc8 { padding-top: 52px; }
+  .hm-hero { min-height: 0; }
+  .hm-hero-tx { padding: 56px 0 60px; }
   .svc8 { padding: 52px 0 60px; }
   .svc8 h2 { margin-bottom: 22px; }
-  .va .svc8 ul { grid-template-columns: 1fr 1fr; gap: 26px 12px; }
-  .vb .svc8 ul { grid-template-columns: 1fr; }
-  .vb .svc8 a { grid-template-columns: 112px 1fr 18px; gap: 16px; }
+  .svc8 ul { grid-template-columns: 1fr 1fr; gap: 26px 12px; }
   .sv-tx b { font-size: 18.5px; }
   .sv-tx small { font-size: 13.5px; }
   .prep-list { grid-template-columns: 1fr; }
-  .cases { grid-template-columns: 1fr 1fr; }
   .btn-ghost { height: 58px; }
   .sec { padding: 60px 0; }
   .sh { margin-bottom: 30px; }
