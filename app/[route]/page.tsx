@@ -17,7 +17,7 @@ export const generateStaticParams = () => [...ROUTES.map((route) => ({ route: ro
 const META: Record<Route, { title: string; desc: string; h1: string; lead: string }> = {
   map: { title: `${REGIONS} 집수리 지역 찾기 | 집수리업체·싱크대수리·타일보수·현관문수리`, desc: `${REGIONS} 집수리 글을 시·구·동으로 찾습니다. 집수리, 싱크대수리, 현관문수리, 타일보수 글이 동마다 있어 가까운 동부터 봅니다.`,
     h1: `${REGIONS} 집수리 지역 찾기`, lead: '' },
-  area: { title: `${REGIONS} 동네별 집수리·싱크대수리·현관문수리·타일보수·부분도배·방문수리`, desc: `${REGIONS} 동네별 집수리 글 목록. 싱크대수리, 방문수리, 현관문도색, 벽 구멍 수리를 동 이름으로 찾아보세요. 이사 전 원상복구 글도 있습니다.`,
+  area: { title: `${REGIONS} 동네별 집수리·싱크대수리·현관문수리·타일보수·부분도배·방문수리`, desc: `${REGIONS} 동네별 집수리 글 목록. 싱크대수리, 방문수리, 현관문도색, 벽 구멍 수리를 동 이름으로 찾아보세요. 원상복구 글도 있습니다.`,
     h1: `${REGIONS} 동네별 집수리`, lead: '' },
   grid: { title: `${REGIONS} 집수리 작업별 보기 | 싱크대수리·현관문도색·방문수리·타일보수`, desc: `${REGIONS} 집수리를 작업별로 모았습니다. 싱크대수리, 현관문도색, 방문수리, 타일보수를 수리 전후 사진과 봅니다. 부분도배·원상복구도 있습니다.`,
     h1: `${REGIONS} 집수리 작업별 보기`, lead: '' },

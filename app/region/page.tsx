@@ -8,7 +8,7 @@ import { photo } from '../../lib/photos';
 import { Actions, IconArrow, JsonLd, PhotoTop } from '../../components/Common';
 
 const TITLE = `${REGIONS} 집수리·싱크대수리·타일보수·현관문수리·부분도배 구·시·군별`;
-const DESC = `서울 25개 구와 경기 31개 시·군의 집수리·싱크대수리·타일보수·현관문수리. 지역별 수리 글을 모았고 파손된 부분만 고칩니다.`;
+const DESC = `서울 25개 구와 경기 31개 시·군의 집수리·싱크대수리·타일보수·현관문수리. 지역별 수리 글을 모았고 파손된 부분만 골라 고칩니다.`;
 export const metadata: Metadata = {
   title: TITLE, description: DESC, alternates: { canonical: '/region' },
   ...(openCities().length ? {} : { robots: { index: false } }),   // 공개된 글이 없을 때는 빈 목록이라 검색에서 뺀다
