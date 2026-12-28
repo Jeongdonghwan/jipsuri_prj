@@ -5,7 +5,7 @@ import { notFound } from 'next/navigation';
 import { ROUTE_NAME, Route, getTest, getTestPosts, linkName, encPath, testOg, Block } from '../../../../lib/test';
 import { breadcrumbJsonLd, faqJsonLd } from '../../../../lib/jsonld';
 import { BRAND, SITE_URL, UPDATED, shareMeta } from '../../../../lib/site';
-import { CASES_PH, svcPhoto, wordService } from '../../../../lib/photos';
+import { CASES_PH, wordPhoto } from '../../../../lib/photos';
 import { Actions, BeforeAfter, JsonLd, PhotoTop, Side } from '../../../../components/Common';
 
 export const dynamicParams = false;
@@ -56,7 +56,7 @@ export default function TestPage({ params }: P) {
         { '@context': 'https://schema.org', '@type': 'Article', headline: p.title, description: p.description, url: `${SITE_URL}${encPath(p.path)}`, dateModified: UPDATED, inLanguage: 'ko',
           author: { '@id': `${SITE_URL}/#business` }, publisher: { '@id': `${SITE_URL}/#business` }, image: `${SITE_URL}/og/${encodeURIComponent(testOg(p))}.jpg` },
       ]} />
-      <PhotoTop photo={svcPhoto(wordService(p.word))} className="page-hero">
+      <PhotoTop photo={wordPhoto(p.word)} className="page-hero">
         <nav className="crumbs" aria-label="경로"><Link href="/main" prefetch={false}>홈</Link><span>/</span><Link href={`/${route}`} prefetch={false}>{ROUTE_NAME[route]}</Link><span>/</span><span>{p.sgg} {p.dong}</span></nav>
         <h1 className="page-title">{p.title}</h1>
         <p className="page-lead">{p.sido} {p.sgg} {p.dong} · {p.word}</p>

@@ -1,4 +1,4 @@
-// 메인 — 사진 띠 위 가운데 제목 · 작업 사진 카드 8칸 · 고민 세 가지 · 방식 세 가지(수리 전후 사진) · 작업 사례 · 문자 보내는 법(짙은 띠) · 지역 · 질문
+// 메인 — 밝은 첫 화면(왼쪽 제목·오른쪽 수리 전·후 한 쌍) · 작업 사진 카드 8칸 · 고민 세 가지 · 방식 세 가지(수리 전후 사진) · 작업 사례 · 문자 보내는 법(짙은 띠) · 지역 · 질문
 // 화면 구성 참고: shinteather.com (2026-12-28 캡처로 확인 — 톤·배치만, 문구·사진은 가져오지 않음). 사실 근거: FACTS.md(집수리신선생 블로그). 가격·보증·후기·건수 없음.
 import type { Metadata } from 'next';
 import Link from 'next/link';
@@ -6,7 +6,7 @@ import { SVC, SVC_ORDER, PREP } from '../lib/svc';
 import { ROUTES, ROUTE_NAME, testOf, linkName, encPath, testOg } from '../lib/test';
 import { BRAND, CONTACT, REGIONS, shareMeta, sms } from '../lib/site';
 import { faqJsonLd, itemListJsonLd } from '../lib/jsonld';
-import { CASES_PH, HERO_STRIP, svcCase } from '../lib/photos';
+import { CASES_PH, HERO_CASE, svcCase } from '../lib/photos';
 import { Actions, BeforeAfter, IconArrow, JsonLd, SectionHead } from './Common';
 
 // title·description: 영업 지역 + 검색되는 말(seo-meta, 네이버 월 검색수 2026-12-22 조회: 집수리·타일보수·싱크대수리·현관문수리·부분도배)
@@ -53,15 +53,19 @@ export function Home() {
       <JsonLd data={[faqJsonLd(FAQ), itemListJsonLd(top.map((p) => ({ name: linkName(p), path: encPath(p.path), image: `/og/${encodeURIComponent(testOg(p))}.jpg` })))]} />
 
       <section className="hm-hero">
-        <div className="hm-hero-ph">
-          {HERO_STRIP.map((c) => <img key={c.id} src={`/img/${c.after}`} alt={`${c.place} ${c.title} 수리 후`} width={900} height={900} />)}
-        </div>
         <div className="wrap hm-hero-in">
+          <figure className="hm-hero-ph">
+            <div><img src={`/img/${HERO_CASE.before}`} alt={`${HERO_CASE.place} ${HERO_CASE.title} 수리 전`} width={900} height={900} /><span>수리 전</span></div>
+            <div><img src={`/img/${HERO_CASE.after}`} alt={`${HERO_CASE.place} ${HERO_CASE.title} 수리 후`} width={900} height={900} /><span className="ba-after">수리 후</span></div>
+            <figcaption>{HERO_CASE.place} · {HERO_CASE.title}</figcaption>
+          </figure>
+          <div className="hm-hero-tx">
           <p className="eye">{REGIONS.replace(/·/g, ' · ')} 집수리</p>
           <h1><span>교체 말고 부분 수리</span>{' '}<span className="hero-sub">싱크대 · 방문 · 현관문 · 벽 · 타일 원상복구</span></h1>
           <p className="hm-lead">집 안에 깨지거나 상한 곳이 있으면 전체를 뜯지 않고 그 자리만 고칩니다. 고칠 곳 사진을 동네 이름과 함께 문자로 보내 주시면 수리가 되는지부터 답해 드립니다.</p>
           <Actions />
           <p className="hm-area">작업 지역 <b>서울 25개 구 · 경기 31개 시·군</b></p>
+          </div>
         </div>
       </section>
 

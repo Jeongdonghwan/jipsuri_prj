@@ -58,22 +58,28 @@ h1, h2, h3 { font-weight: 800; line-height: 1.28; letter-spacing: -.025em; color
 
 .eye { font-size: 15px; font-weight: 700; color: #7fb0ff; margin-bottom: 16px; }
 
-/* 메인 첫 화면 — 수리 뒤 사진 넷이 화면 폭을 채우고, 남색 막 위 가운데에 제목 */
-.hm-hero { position: relative; background: var(--ink); color: #fff; overflow: hidden; }
-.hm-hero-ph { position: absolute; inset: 0; display: grid; grid-template-columns: repeat(4, 1fr); }
-.hm-hero-ph img { width: 100%; height: 100%; object-fit: cover; }
-.hm-hero-ph::after { content: ''; position: absolute; inset: 0; background: rgba(17, 32, 59, .7); }
-.hm-hero-in { position: relative; padding: 116px 0 108px; display: flex; flex-direction: column; align-items: center; text-align: center; }
-.hm-hero-in > * { max-width: 780px; }
-.hm-hero .eye { color: #a9c8ff; }
-.hm-hero h1 { font-size: clamp(38px, 5.6vw, 70px); line-height: 1.14; color: #fff; }
+/* 메인 첫 화면 — 옅은 파랑 바탕. 왼쪽 제목·버튼, 오른쪽에 수리 전·후 한 쌍을 막 없이 또렷하게(900px 사진이라 늘리지 않는다) */
+.hm-hero { background: var(--sky); }
+.hm-hero-in { display: grid; grid-template-columns: minmax(0, 1fr) 590px; gap: 56px; align-items: center; padding: 68px 0 72px; }
+.hm-hero-tx { order: -1; }
+.hm-hero-ph { display: grid; grid-template-columns: 1fr 1fr; gap: 4px; }
+.hm-hero-ph.one { grid-template-columns: 1fr; }
+.hm-hero-ph div { position: relative; overflow: hidden; border-radius: var(--r); }
+.hm-hero-ph img { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; }
+.hm-hero-ph.one img { aspect-ratio: 1; }
+.hm-hero-ph span { position: absolute; left: 0; top: 0; padding: 5px 14px; font-size: 14.5px; font-weight: 700; color: #fff; background: rgba(17, 32, 59, .78); }
+.hm-hero-ph .ba-after { background: var(--blue); }
+.hm-hero-ph figcaption { grid-column: 1 / -1; margin-top: 6px; }
+.hm-hero .eye { color: var(--blue-d); }
+.hm-hero h1 { font-size: clamp(36px, 4.5vw, 58px); line-height: 1.16; }
 .hm-hero h1 > span { display: block; }
-.hero-sub { display: block; margin-top: 18px; font-size: .36em; font-weight: 600; color: #dbe4f1; letter-spacing: -.01em; }
+.hero-sub { display: block; margin-top: 16px; font-size: .38em; font-weight: 600; color: #3d4c66; letter-spacing: -.01em; }
 .ray-h1 .hero-sub { font-size: .5em; color: #9cc0ff; }
-.hm-lead { margin-top: 22px; color: #dbe4f1; font-size: 18px; }
-.hm-hero .actions { justify-content: center; }
-.hm-area { margin-top: 30px; font-size: 14.5px; color: #b4c0d2; }
-.hm-area b { color: #fff; font-weight: 600; margin-left: 6px; }
+.hm-lead { margin-top: 20px; color: #3d4c66; font-size: 18px; }
+.hm-hero .btn-ghost { background: #fff; color: var(--ink); }
+.hm-hero .btn-ghost:hover { background: var(--ink); color: #fff; }
+.hm-area { margin-top: 28px; font-size: 14.5px; color: var(--muted); }
+.hm-area b { color: var(--ink); font-weight: 600; margin-left: 6px; }
 
 /* 작업 종류 — 사진 카드 4칸 두 줄(휴대폰 2칸). 이름은 사진 왼쪽 아래 남색 판 */
 .quick { padding-top: 56px; }
@@ -308,13 +314,11 @@ h1, h2, h3 { font-weight: 800; line-height: 1.28; letter-spacing: -.025em; color
   .nav-call { font-size: 15px; padding: 8px 12px; }
   .nav-m { display: flex; justify-content: space-between; padding: 9px 0 11px; font-size: 15px; font-weight: 600; border-top: 1px solid var(--line); }
   .nav-m a { text-decoration: none; }
-  .hm-hero-ph { position: static; grid-template-columns: 1fr 1fr; }
-  .hm-hero-ph img { aspect-ratio: 3 / 2; }
-  .hm-hero-ph::after { display: none; }
-  .hm-hero-in { padding: 36px 0 44px; }
-  .hm-hero-in > * { max-width: none; }
+  .hm-hero-in { grid-template-columns: minmax(0, 1fr); gap: 26px; padding: 20px 0 44px; }
+  .hm-hero-tx { order: 0; }
+  .hm-hero-ph img { aspect-ratio: 4 / 3; }
   .quick { padding-top: 40px; }
-  .quick ul { grid-template-columns: 1fr 1fr; gap: 10px; }
+  .quick ul { gap: 10px; }
   .quick b { font-size: 16.5px; padding: 7px 14px 6px 12px; }
   .btn-ghost { height: 58px; }
   .sec { padding: 60px 0; }
@@ -350,7 +354,7 @@ h1, h2, h3 { font-weight: 800; line-height: 1.28; letter-spacing: -.025em; color
   .sticky-bar .btn-ghost { display: inline-flex; height: auto; margin-left: 8px; padding: 0 16px; }
   .site-footer { padding-bottom: 60px; }
 }
-@media (max-width: 640px) { .cases { grid-template-columns: 1fr; } }
+@media (max-width: 640px) { .cases { grid-template-columns: 1fr; } .quick ul { grid-template-columns: 1fr 1fr; } .hm-hero-ph img { aspect-ratio: 1; } }
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
