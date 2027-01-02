@@ -61,11 +61,16 @@ def v3(w, kw, e):
     d = w.get('desc', '')
     if not 45 <= len(d) <= 80: e.append(f'desc {len(d)}자(45~80, 편마다 직접 쓴다)')
     if CONTACT_RE.search(d) or d.count(',') + d.count('·') >= 4: e.append('desc 에 전화·키워드 나열')
+    if '집수리신선생' in d: e.append('desc 에 상호')
+    m = re.search(r'경우가 많|흔히|많이 찾|그 현장의 기록', json.dumps(w, ensure_ascii=False))   # 2027-01-02 Opus 검수: 근거 없는 빈도 주장·사례 면책 문구
+    if m: e.append(f'근거 없는 빈도 주장·면책 문구 "{m.group(0)}"')
     if re.search(r'\d[\d,]*\s*(개 ?단지|세대)', json.dumps(w, ensure_ascii=False)): e.append('단지·세대 수 숫자')
     e += [f"링크만 모은 절 | {x['h'][:12]}" for x in sec if re.search(r'읽을|읽어 볼|바로가기', x['h'])]
     if not 1 <= len(sents(w['lead'])) <= 3: e.append(f"lead {len(sents(w['lead']))}문장(1~3)")
     if not 4 <= len(sec) <= 7: e.append(f'절 {len(sec)}개(4~7)')
     if sum(kw in x['h'] for x in sec) > 2: e.append('키워드 든 절 제목 3개 이상')
+    if sum(x['h'].rstrip().endswith('?') for x in sec) > 3: e.append('질문형 절 4개 이상(0~3)')
+    if {x['q'].strip() for x in faq} & {x['h'].strip() for x in sec}: e.append('FAQ 질문이 절 제목과 같음')
     for x in sec:
         paras = [flat(l) for l in (l.strip() for l in x['p'].split('\n')) if l and not l.startswith('|') and not re.match(r'(\d+\.|-)\s', l)]
         if paras and CONJ.match(paras[0]): e.append(f"접속어로 시작 | {x['h'][:14]}")
