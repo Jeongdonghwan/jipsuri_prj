@@ -62,6 +62,7 @@ def v3(w, kw, e):
     if not 45 <= len(d) <= 80: e.append(f'desc {len(d)}자(45~80, 편마다 직접 쓴다)')
     if CONTACT_RE.search(d) or d.count(',') + d.count('·') >= 4: e.append('desc 에 전화·키워드 나열')
     if '집수리신선생' in d: e.append('desc 에 상호')
+    if len(set(re.findall(r'20\d\d년 ?\d+월', json.dumps(w, ensure_ascii=False)))) > 1: e.append('실제 작업 이야기가 두 건 이상(한 글에 한 건 — FAQ·이웃 작업 절 포함)')
     m = re.search(r'경우가 많|흔히|많이 찾|그 현장의 기록', json.dumps(w, ensure_ascii=False))   # 2027-01-02 Opus 검수: 근거 없는 빈도 주장·사례 면책 문구
     if m: e.append(f'근거 없는 빈도 주장·면책 문구 "{m.group(0)}"')
     if re.search(r'\d[\d,]*\s*(개 ?단지|세대)', json.dumps(w, ensure_ascii=False)): e.append('단지·세대 수 숫자')
